@@ -5,4 +5,4 @@ pages_build_output_dir = "."
 [[d1_databases]]
 binding = "DB"
 database_name = "barberia-cm-db"
-database_id = "PEGA_AQUI_TU_DATABASE_ID_DE_D1"
+database_id = "12ae6425-1e26-4f35-bfd7-af40b3ab9d81"
