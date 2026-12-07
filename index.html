@@ -1,0 +1,2951 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peluquería y Barbería Christian Martínez | Reserva por WhatsApp</title>
+  <meta name="description" content="Peluquería y Barbería Christian Martínez. Cortes clásicos, degradados modernos y arreglo de barba. Reservá tu turno en segundos directo por WhatsApp." />
+
+  <!-- Google Fonts: Cinzel & Playfair Display (Serif clásica) + Montserrat & Inter (Sans limpia) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome para íconos nítidos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            matte: '#0B0B0B',
+            charcoal: '#161616',
+            charcoalLight: '#1F1F1F',
+            gold: {
+              DEFAULT: '#D4AF37',
+              dark: '#C5A028',
+              light: '#E8C85A',
+              muted: 'rgba(212, 175, 55, 0.15)',
+            },
+            cream: '#F5F5F0',
+            silver: '#A3A3A3',
+            whatsapp: '#25D366',
+          },
+          fontFamily: {
+            serifDisplay: ['Cinzel', 'Playfair Display', 'serif'],
+            serifSub: ['Playfair Display', 'serif'],
+            sans: ['Inter', 'Montserrat', 'sans-serif'],
+            montserrat: ['Montserrat', 'sans-serif'],
+          },
+          boxShadow: {
+            goldGlow: '0 0 25px rgba(212, 175, 55, 0.18)',
+            goldStrong: '0 8px 25px -5px rgba(212, 175, 55, 0.35)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #0B0B0B;
+      color: #F5F5F0;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B0B0B;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2b2616;
+      border: 1px solid #C5A028;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D4AF37;
+    }
+
+    .barber-bg-pattern {
+      background-image: 
+        radial-gradient(circle at 50% 25%, rgba(212, 175, 55, 0.10) 0%, rgba(11, 11, 11, 0.96) 65%),
+        repeating-linear-gradient(45deg, rgba(212, 175, 55, 0.02) 0px, rgba(212, 175, 55, 0.02) 1px, transparent 1px, transparent 12px);
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F5E093 0%, #D4AF37 50%, #AA8219 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    @keyframes pulseGold {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.45);
+      }
+      50% {
+        box-shadow: 0 0 0 12px rgba(37, 211, 102, 0);
+      }
+    }
+    .whatsapp-pulse {
+      animation: pulseGold 2.4s infinite;
+    }
+
+    @keyframes shakePin {
+      0%, 100% { transform: translateX(0); }
+      20%, 60% { transform: translateX(-8px); }
+      40%, 80% { transform: translateX(8px); }
+    }
+    .pin-shake {
+      animation: shakePin 0.35s ease-in-out;
+    }
+
+    input[type="date"]::-webkit-calendar-picker-indicator {
+      filter: invert(0.85) sepia(0.5) saturate(3) hue-rotate(10deg);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body class="bg-matte text-cream antialiased selection:bg-gold selection:text-matte">
+
+  <!-- ======================================================================== -->
+  <!--                         VISTA PÚBLICA DE LA BARBERÍA                     -->
+  <!-- ======================================================================== -->
+  <div id="public-site-view">
+
+    <!-- ==================== 1. NAVEGACIÓN SUPERIOR (NAVBAR FIJA) ==================== -->
+    <header class="fixed top-0 inset-x-0 z-50 bg-matte/85 backdrop-blur-md border-b border-gold/25 transition-all duration-300">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-2">
+        
+        <a href="#inicio" class="flex items-center gap-2.5 group focus:outline-none">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-charcoal border border-gold/60 flex items-center justify-center p-1 shadow-goldGlow group-hover:border-gold transition-colors">
+            <svg viewBox="0 0 120 120" class="w-full h-full" aria-hidden="true">
+              <circle cx="60" cy="60" r="54" fill="#121212" stroke="#D4AF37" stroke-width="3" />
+              <g stroke="#E5E5E0" stroke-width="4" stroke-linecap="round">
+                <line x1="28" y1="34" x2="92" y2="86" />
+                <line x1="92" y1="34" x2="28" y2="86" />
+              </g>
+              <rect x="52" y="28" width="16" height="64" rx="8" fill="#161616" stroke="#D4AF37" stroke-width="2.5" />
+              <path d="M53 42 L67 34 M53 56 L67 48 M53 70 L67 62 M53 82 L67 74" stroke="#D4AF37" stroke-width="3" />
+              <text x="24" y="65" fill="#D4AF37" font-family="Cinzel, serif" font-weight="700" font-size="18" text-anchor="middle">C</text>
+              <text x="96" y="65" fill="#D4AF37" font-family="Cinzel, serif" font-weight="700" font-size="18" text-anchor="middle">M</text>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-serifDisplay text-sm sm:text-base font-bold tracking-wider text-cream leading-tight">
+              CM <span class="text-gold mx-0.5">|</span> CHRISTIAN MARTÍNEZ
+            </span>
+            <span class="text-[10px] sm:text-xs uppercase tracking-[0.2em] text-silver">
+              Peluquería &amp; Barbería
+            </span>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-silver">
+          <a href="#servicios" class="hover:text-gold transition-colors py-2">Servicios</a>
+          <a href="#horarios" class="hover:text-gold transition-colors py-2">Horarios</a>
+          <a href="#reservar" class="hover:text-gold transition-colors py-2">Reservar</a>
+          <a href="#contacto" class="hover:text-gold transition-colors py-2">Contacto</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <a href="#reservar" class="inline-flex items-center gap-2 bg-gradient-to-r from-gold-dark via-gold to-gold-dark hover:brightness-110 text-matte font-montserrat font-bold text-xs sm:text-sm px-3.5 sm:px-5 py-2.5 rounded-xl shadow-goldStrong transition-all active:scale-95">
+            <i class="fa-regular fa-calendar-check"></i>
+            <span>Reservar Turno</span>
+          </a>
+        </div>
+      </div>
+
+      <nav class="md:hidden flex items-center justify-around border-t border-gold/15 bg-charcoal/95 text-xs font-medium text-silver py-2 px-2">
+        <a href="#servicios" class="px-3 py-1 rounded-lg hover:text-gold active:bg-gold/10 transition">Servicios</a>
+        <a href="#horarios" class="px-3 py-1 rounded-lg hover:text-gold active:bg-gold/10 transition">Horarios</a>
+        <a href="#reservar" class="px-3 py-1 rounded-lg text-gold font-semibold active:bg-gold/10 transition">Turnos</a>
+        <a href="#contacto" class="px-3 py-1 rounded-lg hover:text-gold active:bg-gold/10 transition">Contacto</a>
+      </nav>
+    </header>
+
+    <!-- ==================== 2. SECCIÓN HERO ==================== -->
+    <section id="inicio" class="relative pt-32 pb-16 sm:pt-36 sm:pb-24 barber-bg-pattern border-b border-gold/20 overflow-hidden">
+      <div class="pointer-events-none absolute inset-0 flex items-center justify-center opacity-[0.045]">
+        <svg viewBox="0 0 300 300" class="w-[520px] h-[520px] max-w-none">
+          <circle cx="150" cy="150" r="140" fill="none" stroke="#D4AF37" stroke-width="6" />
+          <line x1="60" y1="80" x2="240" y2="220" stroke="#F5F5F0" stroke-width="14" stroke-linecap="round" />
+          <line x1="240" y1="80" x2="60" y2="220" stroke="#F5F5F0" stroke-width="14" stroke-linecap="round" />
+          <rect x="132" y="65" width="36" height="170" rx="18" fill="none" stroke="#D4AF37" stroke-width="6" />
+        </svg>
+      </div>
+
+      <div class="relative max-w-5xl mx-auto px-4 sm:px-6 text-center flex flex-col items-center">
+        
+        <div class="flex flex-wrap items-center justify-center gap-2.5 mb-7">
+          <span id="live-status-badge" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium bg-charcoal border border-gold/35 text-cream shadow-sm">
+            <span id="live-status-dot" class="w-2.5 h-2.5 rounded-full bg-gold animate-pulse"></span>
+            <span id="live-status-text">Verificando horario...</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium bg-gold/10 border border-gold/30 text-gold-light">
+            <i class="fa-solid fa-scissors text-[11px]"></i>
+            Atención con turno y por orden de llegada
+          </span>
+        </div>
+
+        <div class="w-36 h-36 sm:w-44 sm:h-44 mb-6 relative group">
+          <div class="absolute inset-0 rounded-full bg-gold/15 blur-xl group-hover:bg-gold/25 transition-all"></div>
+          <svg viewBox="0 0 260 260" class="relative w-full h-full drop-shadow-[0_10px_20px_rgba(0,0,0,0.85)]" role="img" aria-label="Logotipo Christian Martínez Barber">
+            <defs>
+              <linearGradient id="goldMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#F5DF8D" />
+                <stop offset="50%" stop-color="#D4AF37" />
+                <stop offset="100%" stop-color="#9E7B1C" />
+              </linearGradient>
+              <linearGradient id="bladeSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFFFFF" />
+                <stop offset="50%" stop-color="#D4D4D0" />
+                <stop offset="100%" stop-color="#8A8A85" />
+              </linearGradient>
+              <path id="topTextArc" d="M 38,130 A 92,92 0 1,1 222,130" />
+              <path id="bottomTextArc" d="M 48,145 A 84,84 0 0,0 212,145" />
+            </defs>
+
+            <circle cx="130" cy="130" r="122" fill="#101010" stroke="url(#goldMetal)" stroke-width="3.5" />
+            <circle cx="130" cy="130" r="113" fill="none" stroke="#D4AF37" stroke-width="1" stroke-opacity="0.45" />
+            <circle cx="130" cy="130" r="76" fill="#161616" stroke="#D4AF37" stroke-width="1.2" stroke-opacity="0.35" />
+
+            <text fill="url(#goldMetal)" font-family="Cinzel, serif" font-weight="700" font-size="15.5" letter-spacing="2.4">
+              <textPath href="#topTextArc" startOffset="50%" text-anchor="middle">
+                CHRISTIAN MARTÍNEZ
+              </textPath>
+            </text>
+
+            <text fill="url(#goldMetal)" font-family="Cinzel, serif" font-weight="700" font-size="15" letter-spacing="6">
+              <textPath href="#bottomTextArc" startOffset="50%" text-anchor="middle">
+                BARBER
+              </textPath>
+            </text>
+
+            <g transform="rotate(36 130 130)">
+              <rect x="34" y="123" width="84" height="13" rx="6.5" fill="#232323" stroke="url(#goldMetal)" stroke-width="1.8" />
+              <circle cx="44" cy="129.5" r="2.2" fill="#D4AF37" />
+              <path d="M 118,122 L 218,121 C 224,121 226,125 224,132 L 216,136 L 118,135 Z" fill="url(#bladeSteel)" />
+              <line x1="120" y1="125" x2="218" y2="124" stroke="#555" stroke-width="1" />
+              <circle cx="118" cy="129" r="3" fill="#D4AF37" />
+            </g>
+
+            <g transform="rotate(-36 130 130)">
+              <rect x="142" y="123" width="84" height="13" rx="6.5" fill="#232323" stroke="url(#goldMetal)" stroke-width="1.8" />
+              <circle cx="216" cy="129.5" r="2.2" fill="#D4AF37" />
+              <path d="M 142,122 L 42,121 C 36,121 34,125 36,132 L 44,136 L 142,135 Z" fill="url(#bladeSteel)" />
+              <line x1="140" y1="125" x2="42" y2="124" stroke="#555" stroke-width="1" />
+              <circle cx="142" cy="129" r="3" fill="#D4AF37" />
+            </g>
+
+            <g>
+              <rect x="31" y="114" width="32" height="28" rx="5" fill="#141414" stroke="url(#goldMetal)" stroke-width="1.8" />
+              <text x="47" y="134" fill="url(#goldMetal)" font-family="Cinzel, serif" font-weight="800" font-size="18" text-anchor="middle">C</text>
+
+              <rect x="197" y="114" width="32" height="28" rx="5" fill="#141414" stroke="url(#goldMetal)" stroke-width="1.8" />
+              <text x="213" y="134" fill="url(#goldMetal)" font-family="Cinzel, serif" font-weight="800" font-size="18" text-anchor="middle">M</text>
+            </g>
+
+            <g>
+              <path d="M 118,64 Q 130,52 142,64 Z" fill="url(#goldMetal)" />
+              <rect x="115" y="64" width="30" height="5" rx="2.5" fill="url(#goldMetal)" />
+              <rect x="119" y="69" width="22" height="122" rx="3" fill="#121212" stroke="url(#goldMetal)" stroke-width="2" />
+              <g stroke="url(#goldMetal)" stroke-width="5.5" stroke-linecap="round">
+                <line x1="121" y1="84" x2="139" y2="74" />
+                <line x1="121" y1="104" x2="139" y2="94" />
+                <line x1="121" y1="124" x2="139" y2="114" />
+                <line x1="121" y1="144" x2="139" y2="134" />
+                <line x1="121" y1="164" x2="139" y2="154" />
+                <line x1="121" y1="184" x2="139" y2="174" />
+              </g>
+              <rect x="115" y="191" width="30" height="5" rx="2.5" fill="url(#goldMetal)" />
+              <path d="M 118,196 Q 130,208 142,196 Z" fill="url(#goldMetal)" />
+            </g>
+          </svg>
+        </div>
+
+        <p class="font-montserrat text-xs sm:text-sm font-semibold tracking-[0.28em] uppercase text-gold mb-2">
+          PELUQUERÍA Y BARBERÍA 💈
+        </p>
+
+        <h1 class="font-serifDisplay text-3xl sm:text-5xl md:text-6xl font-bold tracking-wide uppercase gold-gradient-text mb-4 leading-tight">
+          CHRISTIAN MARTÍNEZ
+        </h1>
+
+        <div class="flex items-center justify-center gap-3 w-full max-w-xs mb-5">
+          <span class="h-px flex-1 bg-gradient-to-r from-transparent to-gold/70"></span>
+          <i class="fa-solid fa-diamond text-[9px] text-gold"></i>
+          <span class="h-px flex-1 bg-gradient-to-l from-transparent to-gold/70"></span>
+        </div>
+
+        <p class="text-silver text-base sm:text-lg max-w-2xl leading-relaxed mb-8 px-2">
+          Cortes clásicos, degradados modernos y arreglo de barba con atención personalizada. Reservá tu lugar en segundos directo por WhatsApp.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3.5 w-full max-w-lg">
+          <a href="#reservar" class="flex-1 inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-gold-dark via-gold to-gold-dark hover:brightness-110 text-matte font-montserrat font-bold text-sm sm:text-base px-6 py-4 rounded-xl shadow-goldStrong transition-all active:scale-95">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            <span>Agendar Turno Ahora</span>
+          </a>
+
+          <a href="https://wa.me/595973518399?text=Hola%20Christian%2C%20quisiera%20consultar%20disponibilidad%20para%20un%20corte%20por%20fuera%20del%20horario%20habitual." target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 bg-charcoal hover:bg-charcoalLight text-cream border border-gold/50 hover:border-gold font-montserrat font-semibold text-sm sm:text-base px-5 py-4 rounded-xl transition-all active:scale-95">
+            <i class="fa-regular fa-clock text-gold"></i>
+            <span>Consultar Horario Especial</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SECCIÓN DE SERVICIOS ==================== -->
+    <section id="servicios" class="py-16 sm:py-24 px-4 sm:px-6 max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-gold font-montserrat text-xs font-semibold uppercase tracking-[0.25em]">
+          Precisión &amp; Estilo
+        </span>
+        <h2 class="font-serifDisplay text-2xl sm:text-4xl font-bold text-cream mt-2 mb-3">
+          Nuestros Servicios
+        </h2>
+        <p class="text-silver text-sm sm:text-base">
+          Seleccioná el servicio que buscás para cargarlo automáticamente en tu reserva de WhatsApp.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+        
+        <article class="bg-charcoal border border-gold/25 hover:border-gold/70 rounded-2xl p-6 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 shadow-lg group">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <div class="w-12 h-12 rounded-xl bg-matte border border-gold/40 flex items-center justify-center text-gold text-xl group-hover:bg-gold group-hover:text-matte transition-colors">
+                <i class="fa-solid fa-scissors"></i>
+              </div>
+              <span class="text-[11px] font-montserrat font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-gold/10 text-gold border border-gold/30">
+                Turno 45 min
+              </span>
+            </div>
+            <h3 class="font-serifDisplay text-lg sm:text-xl font-bold text-cream mb-2">
+              Corte Clásico / Moderno
+            </h3>
+            <p class="text-silver text-sm leading-relaxed mb-6">
+              Trabajo a tijera, máquina y degradado (<span class="text-cream/90">fade</span> bajo, medio o alto) adaptado a la forma de tu rostro y estilo personal.
+            </p>
+          </div>
+          <button type="button" onclick="selectServiceAndScroll('Corte de Cabello')" class="w-full py-3 px-4 rounded-xl bg-matte hover:bg-gold text-gold hover:text-matte border border-gold/50 font-montserrat font-semibold text-xs sm:text-sm transition-all flex items-center justify-center gap-2 active:scale-95">
+            <span>Seleccionar este servicio</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </button>
+        </article>
+
+        <article class="bg-charcoal border-2 border-gold/60 rounded-2xl p-6 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 shadow-goldGlow relative group">
+          <div class="absolute -top-3 right-5 bg-gold text-matte font-montserrat font-bold text-[10px] uppercase tracking-widest px-3 py-0.5 rounded-full">
+            Más elegido
+          </div>
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <div class="w-12 h-12 rounded-xl bg-gold text-matte flex items-center justify-center text-xl">
+                <i class="fa-solid fa-crown"></i>
+              </div>
+              <span class="text-[11px] font-montserrat font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-gold/15 text-gold-light border border-gold/40">
+                Turno 60 min
+              </span>
+            </div>
+            <h3 class="font-serifDisplay text-lg sm:text-xl font-bold text-cream mb-2">
+              Corte + Barba Completa
+            </h3>
+            <p class="text-silver text-sm leading-relaxed mb-6">
+              Combo integral: corte de cabello a elección más rebaje, simetría y perfilado detallado de barba para un acabado impecable.
+            </p>
+          </div>
+          <button type="button" onclick="selectServiceAndScroll('Corte + Barba')" class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-gold-dark via-gold to-gold-dark hover:brightness-110 text-matte font-montserrat font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2 active:scale-95 shadow-goldStrong">
+            <span>Seleccionar este servicio</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </button>
+        </article>
+
+        <article class="bg-charcoal border border-gold/25 hover:border-gold/70 rounded-2xl p-6 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 shadow-lg group">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <div class="w-12 h-12 rounded-xl bg-matte border border-gold/40 flex items-center justify-center text-gold text-xl group-hover:bg-gold group-hover:text-matte transition-colors">
+                <i class="fa-solid fa-user-tie"></i>
+              </div>
+              <span class="text-[11px] font-montserrat font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-gold/10 text-gold border border-gold/30">
+                Turno 45 min
+              </span>
+            </div>
+            <h3 class="font-serifDisplay text-lg sm:text-xl font-bold text-cream mb-2">
+              Perfilado y Ritual de Barba
+            </h3>
+            <p class="text-silver text-sm leading-relaxed mb-6">
+              Definición precisa de contornos con navaja, rebaje parejo y terminación prolija para mantener tu barba ordenada y con presencia.
+            </p>
+          </div>
+          <button type="button" onclick="selectServiceAndScroll('Arreglo de Barba')" class="w-full py-3 px-4 rounded-xl bg-matte hover:bg-gold text-gold hover:text-matte border border-gold/50 font-montserrat font-semibold text-xs sm:text-sm transition-all flex items-center justify-center gap-2 active:scale-95">
+            <span>Seleccionar este servicio</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </button>
+        </article>
+
+        <article class="bg-charcoal border border-gold/25 hover:border-gold/70 rounded-2xl p-6 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 shadow-lg group">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-4">
+              <div class="w-12 h-12 rounded-xl bg-matte border border-gold/40 flex items-center justify-center text-gold text-xl group-hover:bg-gold group-hover:text-matte transition-colors">
+                <i class="fa-solid fa-child-reaching"></i>
+              </div>
+              <span class="text-[11px] font-montserrat font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-gold/10 text-gold border border-gold/30">
+                Turno 45 min
+              </span>
+            </div>
+            <h3 class="font-serifDisplay text-lg sm:text-xl font-bold text-cream mb-2">
+              Corte Infantil / Juvenil
+            </h3>
+            <p class="text-silver text-sm leading-relaxed mb-6">
+              Atención paciente, cordial y dedicada para niños y jóvenes, logrando cortes cómodos, prolijos y con estilo actual.
+            </p>
+          </div>
+          <button type="button" onclick="selectServiceAndScroll('Corte de Cabello', 'Corte Infantil / Juvenil')" class="w-full py-3 px-4 rounded-xl bg-matte hover:bg-gold text-gold hover:text-matte border border-gold/50 font-montserrat font-semibold text-xs sm:text-sm transition-all flex items-center justify-center gap-2 active:scale-95">
+            <span>Seleccionar este servicio</span>
+            <i class="fa-solid fa-arrow-right text-xs"></i>
+          </button>
+        </article>
+
+        <article class="bg-charcoal border border-gold/35 hover:border-gold rounded-2xl p-6 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 shadow-lg sm:col-span-2 lg:col-span-2 group">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div class="max-w-xl">
+              <div class="flex items-center gap-3 mb-3">
+                <div class="w-12 h-12 rounded-xl bg-gold/15 border border-gold/50 flex items-center justify-center text-gold text-xl shrink-0">
+                  <i class="fa-regular fa-clock"></i>
+                </div>
+                <div>
+                  <span class="text-[11px] font-montserrat font-semibold uppercase tracking-wider text-gold block">
+                    Flexibilidad Total
+                  </span>
+                  <h3 class="font-serifDisplay text-lg sm:text-xl font-bold text-cream">
+                    Turno Fuera de Horario
+                  </h3>
+                </div>
+              </div>
+              <p class="text-silver text-sm leading-relaxed">
+                ¿Tenés un evento, viaje o horario laboral ajustado? Realizamos cortes por fuera del horario habitual coordinando previamente según disponibilidad. No dudes en consultar.
+              </p>
+            </div>
+            <div class="shrink-0">
+              <button type="button" onclick="selectServiceAndScroll('Corte Fuera de Horario', '', true)" class="w-full md:w-auto py-3.5 px-6 rounded-xl bg-matte hover:bg-gold text-gold hover:text-matte border border-gold font-montserrat font-semibold text-xs sm:text-sm transition-all flex items-center justify-center gap-2 active:scale-95">
+                <span>Coordinar Horario Especial</span>
+                <i class="fa-solid fa-arrow-right text-xs"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ==================== 4. SISTEMA INTERACTIVO DE RESERVA DIRECTA A WHATSAPP ==================== -->
+    <section id="reservar" class="py-16 sm:py-24 px-4 sm:px-6 bg-gradient-to-b from-matte via-charcoal/50 to-matte border-y border-gold/20">
+      <div class="max-w-5xl mx-auto">
+        
+        <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
+          <span class="inline-flex items-center gap-2 text-gold font-montserrat text-xs font-semibold uppercase tracking-[0.25em]">
+            <i class="fa-brands fa-whatsapp text-whatsapp text-sm"></i>
+            Disponibilidad en Tiempo Real
+          </span>
+          <h2 class="font-serifDisplay text-2xl sm:text-4xl font-bold text-cream mt-2 mb-3">
+            Agendá tu Turno
+          </h2>
+          <p class="text-silver text-sm sm:text-base">
+            Elegí tu servicio, fecha y horario disponible. Los turnos ya tomados figuran como <strong class="text-cream">Reservado</strong> en tiempo real para evitar superposiciones.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+          
+          <!-- Columna Izquierda: Pasos del Formulario (7 cols) -->
+          <form id="booking-form" class="lg:col-span-7 bg-charcoal border border-gold/35 rounded-2xl p-5 sm:p-8 shadow-2xl space-y-7" novalidate>
+            
+            <!-- PASO 1: Elegir Servicio -->
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <label class="font-montserrat font-bold text-sm sm:text-base text-cream flex items-center gap-2.5">
+                  <span class="w-6 h-6 rounded-full bg-gold text-matte text-xs font-extrabold flex items-center justify-center">1</span>
+                  Elegí el Servicio
+                </label>
+                <span class="text-xs text-gold font-medium" id="selected-service-label">Corte de Cabello (45 min)</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5" id="service-options">
+                <button type="button" data-service="Corte de Cabello" class="service-btn active-option text-left p-3.5 rounded-xl border border-gold bg-gold/15 text-cream transition-all flex items-center justify-between">
+                  <span class="text-sm font-medium flex items-center gap-2.5">
+                    <i class="fa-solid fa-scissors text-gold w-4 text-center"></i>
+                    <span>Corte de Cabello <small class="block text-[11px] text-gold-light/85 font-normal">Bloque de 45 min</small></span>
+                  </span>
+                  <i class="fa-solid fa-circle-check text-gold check-icon"></i>
+                </button>
+
+                <button type="button" data-service="Corte + Barba" class="service-btn text-left p-3.5 rounded-xl border border-gold/25 bg-matte/80 hover:border-gold/60 text-silver hover:text-cream transition-all flex items-center justify-between">
+                  <span class="text-sm font-medium flex items-center gap-2.5">
+                    <i class="fa-solid fa-crown text-gold w-4 text-center"></i>
+                    <span>Corte + Barba <small class="block text-[11px] text-silver/75 font-normal">Bloque de 60 min</small></span>
+                  </span>
+                  <i class="fa-regular fa-circle text-silver/40 check-icon"></i>
+                </button>
+
+                <button type="button" data-service="Arreglo de Barba" class="service-btn text-left p-3.5 rounded-xl border border-gold/25 bg-matte/80 hover:border-gold/60 text-silver hover:text-cream transition-all flex items-center justify-between">
+                  <span class="text-sm font-medium flex items-center gap-2.5">
+                    <i class="fa-solid fa-user-tie text-gold w-4 text-center"></i>
+                    <span>Arreglo de Barba <small class="block text-[11px] text-silver/75 font-normal">Bloque de 45 min</small></span>
+                  </span>
+                  <i class="fa-regular fa-circle text-silver/40 check-icon"></i>
+                </button>
+
+                <button type="button" data-service="Corte + Cejas" class="service-btn text-left p-3.5 rounded-xl border border-gold/25 bg-matte/80 hover:border-gold/60 text-silver hover:text-cream transition-all flex items-center justify-between">
+                  <span class="text-sm font-medium flex items-center gap-2.5">
+                    <i class="fa-solid fa-eye text-gold w-4 text-center"></i>
+                    <span>Corte + Cejas <small class="block text-[11px] text-silver/75 font-normal">Bloque de 45 min</small></span>
+                  </span>
+                  <i class="fa-regular fa-circle text-silver/40 check-icon"></i>
+                </button>
+
+                <button type="button" data-service="Corte Fuera de Horario" class="service-btn sm:col-span-2 text-left p-3.5 rounded-xl border border-gold/25 bg-matte/80 hover:border-gold/60 text-silver hover:text-cream transition-all flex items-center justify-between">
+                  <span class="text-sm font-medium flex items-center gap-2.5">
+                    <i class="fa-regular fa-clock text-gold w-4 text-center"></i>
+                    Corte Fuera de Horario (A coordinar)
+                  </span>
+                  <i class="fa-regular fa-circle text-silver/40 check-icon"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- PASO 2: Elegir Día con Fecha Real -->
+            <div class="pt-2 border-t border-gold/15">
+              <div class="flex items-center justify-between mb-3">
+                <label class="font-montserrat font-bold text-sm sm:text-base text-cream flex items-center gap-2.5">
+                  <span class="w-6 h-6 rounded-full bg-gold text-matte text-xs font-extrabold flex items-center justify-center">2</span>
+                  Elegí el Día
+                </label>
+                <span class="text-xs text-silver">Domingo cerrado (salvo consulta)</span>
+              </div>
+
+              <div class="grid grid-cols-3 sm:grid-cols-4 gap-2" id="day-options"></div>
+            </div>
+
+            <!-- PASO 3: Selector de Hora (Brechas de 45 min + Estado Reservado) -->
+            <div class="pt-2 border-t border-gold/15">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <label class="font-montserrat font-bold text-sm sm:text-base text-cream flex items-center gap-2.5">
+                  <span class="w-6 h-6 rounded-full bg-gold text-matte text-xs font-extrabold flex items-center justify-center">3</span>
+                  Elegí la Hora
+                </label>
+                <span id="day-schedule-hint" class="text-xs text-gold bg-gold/10 px-2.5 py-1 rounded-md border border-gold/25">
+                  Cargando horarios...
+                </span>
+              </div>
+
+              <div id="slots-legend" class="flex flex-wrap items-center gap-4 text-[11px] text-silver mb-3">
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-matte border border-gold/40"></span> Disponible
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-gold"></span> Seleccionado
+                </span>
+                <span class="inline-flex items-center gap-1.5">
+                  <span class="w-2.5 h-2.5 rounded-sm bg-red-950/80 border border-red-500/40"></span> Reservado
+                </span>
+              </div>
+
+              <div id="standard-time-container">
+                <div id="time-slots-grid" class="space-y-3"></div>
+              </div>
+
+              <div class="mt-4">
+                <label class="inline-flex items-start sm:items-center gap-2.5 cursor-pointer select-none group">
+                  <input type="checkbox" id="special-time-checkbox" class="mt-0.5 sm:mt-0 w-4 h-4 rounded border-gold/50 bg-matte text-gold focus:ring-gold focus:ring-offset-charcoal accent-[#D4AF37]" />
+                  <span class="text-xs sm:text-sm text-silver group-hover:text-cream transition-colors">
+                    Solicitar horario especial por fuera del horario habitual
+                  </span>
+                </label>
+              </div>
+
+              <div id="custom-time-container" class="hidden mt-3 p-4 rounded-xl bg-matte border border-gold/45">
+                <label for="custom-time-input" class="block text-xs font-montserrat font-semibold text-gold uppercase tracking-wider mb-1.5">
+                  Indicá el día y la hora que necesitás *
+                </label>
+                <input type="text" id="custom-time-input" placeholder="Ej: Domingo a las 10:30, o Viernes a las 20:30" class="w-full bg-charcoal border border-gold/30 focus:border-gold rounded-xl px-3.5 py-3 text-sm text-cream placeholder-silver/50 focus:outline-none" />
+                <p class="text-[11px] text-silver mt-1.5">
+                  Christian te confirmará la disponibilidad apenas reciba tu mensaje.
+                </p>
+              </div>
+            </div>
+
+            <!-- PASO 4: Datos del Cliente -->
+            <div class="pt-2 border-t border-gold/15 space-y-4">
+              <label class="font-montserrat font-bold text-sm sm:text-base text-cream flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded-full bg-gold text-matte text-xs font-extrabold flex items-center justify-center">4</span>
+                Tus Datos
+              </label>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="client-name" class="block text-xs font-medium text-silver mb-1.5">
+                    Tu Nombre <span class="text-gold">*</span>
+                  </label>
+                  <input type="text" id="client-name" required placeholder="Ej: Juan Pérez" class="w-full bg-matte border border-gold/30 focus:border-gold rounded-xl px-4 py-3 text-sm text-cream placeholder-silver/45 focus:outline-none transition-colors" />
+                </div>
+
+                <div>
+                  <label for="client-note" class="block text-xs font-medium text-silver mb-1.5">
+                    Nota o estilo deseado <span class="text-silver/60">(Opcional)</span>
+                  </label>
+                  <input type="text" id="client-note" placeholder="Ej: Fade bajo, tijera arriba..." class="w-full bg-matte border border-gold/30 focus:border-gold rounded-xl px-4 py-3 text-sm text-cream placeholder-silver/45 focus:outline-none transition-colors" />
+                </div>
+              </div>
+
+              <div id="form-error-box" class="hidden p-3.5 rounded-xl bg-red-950/70 border border-red-500/60 text-red-200 text-xs sm:text-sm flex items-center gap-2.5">
+                <i class="fa-solid fa-circle-exclamation text-red-400 shrink-0"></i>
+                <span id="form-error-text">Por favor ingresá tu nombre para agendar el turno.</span>
+              </div>
+            </div>
+
+          </form>
+
+          <!-- Columna Derecha: Vista Previa del Mensaje WhatsApp + Recordatorio Calendario (5 cols) -->
+          <div class="lg:col-span-5 lg:sticky lg:top-24 space-y-5">
+            <div class="bg-charcoal border border-gold/40 rounded-2xl p-5 sm:p-6 shadow-goldGlow">
+              <div class="flex items-center justify-between pb-4 mb-4 border-b border-gold/20">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-whatsapp/15 border border-whatsapp/40 flex items-center justify-center text-whatsapp text-lg">
+                    <i class="fa-brands fa-whatsapp"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-montserrat font-bold text-sm text-cream">Vista Previa del Mensaje</h3>
+                    <p class="text-[11px] text-silver">Destino: +595 973 518399</p>
+                  </div>
+                </div>
+                <span class="text-[10px] uppercase tracking-wider px-2 py-1 rounded bg-matte text-gold border border-gold/25">
+                  En vivo
+                </span>
+              </div>
+
+              <div class="bg-[#0E1614] border border-whatsapp/25 rounded-2xl rounded-tl-sm p-4 mb-5 relative">
+                <pre id="whatsapp-preview" class="font-sans text-xs sm:text-sm text-cream/95 whitespace-pre-wrap leading-relaxed"></pre>
+                <div class="text-right mt-2">
+                  <span class="text-[10px] text-silver/70 inline-flex items-center gap-1">
+                    Listo para enviar <i class="fa-solid fa-check-double text-sky-400"></i>
+                  </span>
+                </div>
+              </div>
+
+              <button type="button" id="send-whatsapp-btn" class="w-full py-4 px-5 rounded-xl bg-gradient-to-r from-[#1EBE5D] via-whatsapp to-[#1EBE5D] hover:brightness-105 text-matte font-montserrat font-extrabold text-sm sm:text-base shadow-[0_8px_25px_-5px_rgba(37,211,102,0.45)] transition-all flex items-center justify-center gap-2.5 active:scale-95 cursor-pointer">
+                <i class="fa-brands fa-whatsapp text-xl"></i>
+                <span id="send-whatsapp-btn-text">Reservar y Enviar por WhatsApp</span>
+              </button>
+
+              <p class="text-[11px] text-center text-silver mt-3 leading-relaxed">
+                Al confirmar, el horario queda marcado como <strong class="text-cream">Reservado</strong> y podrás guardar un recordatorio en tu calendario con un toque.
+              </p>
+
+              <!-- TARJETA DE RECORDATORIO EN CALENDARIO (VISIBLE TRAS CONFIRMAR TURNO) -->
+              <div id="calendar-reminder-box" class="hidden mt-5 pt-5 border-t border-gold/30 space-y-3">
+                <div class="flex items-start gap-2.5 bg-gold/10 border border-gold/35 rounded-xl p-3">
+                  <i class="fa-solid fa-bell text-gold mt-0.5"></i>
+                  <div>
+                    <p class="font-montserrat font-bold text-xs text-cream">
+                      ¡Turno reservado! Guardá tu recordatorio
+                    </p>
+                    <p id="calendar-reminder-summary" class="text-[11px] text-gold-light mt-0.5"></p>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                  <a id="google-calendar-link" href="#" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-matte hover:bg-gold text-cream hover:text-matte border border-gold/60 font-montserrat font-bold text-xs transition-all flex items-center justify-center gap-2 text-center">
+                    <i class="fa-regular fa-calendar-plus text-gold"></i>
+                    <span>Google Calendar</span>
+                  </a>
+
+                  <button type="button" id="download-ics-btn" class="py-2.5 px-3 rounded-xl bg-matte hover:bg-charcoalLight text-gold border border-gold/35 hover:border-gold font-montserrat font-semibold text-xs transition-all flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <span>Calendario Celular (.ics)</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. SECCIÓN DE HORARIOS OFICIALES Y FLEXIBILIDAD ==================== -->
+    <section id="horarios" class="py-16 sm:py-24 px-4 sm:px-6 max-w-4xl mx-auto">
+      <div class="bg-charcoal border border-gold/40 rounded-3xl p-6 sm:p-12 shadow-2xl relative overflow-hidden">
+        
+        <div class="pointer-events-none absolute inset-0 flex items-center justify-center opacity-[0.06]">
+          <svg viewBox="0 0 260 260" class="w-80 h-80 sm:w-96 sm:h-96">
+            <circle cx="130" cy="130" r="120" fill="none" stroke="#D4AF37" stroke-width="4" />
+            <line x1="45" y1="70" x2="215" y2="190" stroke="#F5F5F0" stroke-width="12" stroke-linecap="round" />
+            <line x1="215" y1="70" x2="45" y2="190" stroke="#F5F5F0" stroke-width="12" stroke-linecap="round" />
+            <rect x="116" y="55" width="28" height="150" rx="14" fill="none" stroke="#D4AF37" stroke-width="4" />
+          </svg>
+        </div>
+
+        <div class="relative z-10">
+          <div class="text-center mb-8">
+            <p class="font-serifDisplay text-xs sm:text-sm tracking-[0.25em] text-gold uppercase mb-1">
+              Christian Martínez
+            </p>
+            <h2 class="font-serifDisplay text-3xl sm:text-5xl font-bold tracking-wider text-cream uppercase">
+              HORARIOS
+            </h2>
+            <div class="w-full max-w-md mx-auto h-px bg-gradient-to-r from-transparent via-gold to-transparent mt-4"></div>
+          </div>
+
+          <div class="max-w-xl mx-auto divide-y divide-gold/15 text-sm sm:text-lg font-montserrat">
+            <div class="py-3.5 flex items-center justify-between gap-4" data-schedule-day="1">
+              <span class="font-semibold tracking-wide text-cream">LUNES</span>
+              <span class="text-cream/90 font-medium">14:00 A 19:30</span>
+            </div>
+
+            <div class="py-3.5 flex items-center justify-between gap-4" data-schedule-day="2">
+              <span class="font-semibold tracking-wide text-cream">MARTES</span>
+              <span class="text-cream/90 font-medium">14:00 A 19:30</span>
+            </div>
+
+            <div class="py-3.5 flex items-center justify-between gap-4" data-schedule-day="3">
+              <span class="font-semibold tracking-wide text-cream">MIÉRCOLES</span>
+              <span class="text-cream/90 font-medium">17:00 A 20:00</span>
+            </div>
+
+            <div class="py-3.5 flex items-center justify-between gap-4" data-schedule-day="4">
+              <span class="font-semibold tracking-wide text-cream">JUEVES</span>
+              <span class="text-cream/90 font-medium">14:00 A 19:30</span>
+            </div>
+
+            <div class="py-3.5 flex items-center justify-between gap-4" data-schedule-day="5">
+              <span class="font-semibold tracking-wide text-cream">VIERNES</span>
+              <span class="text-cream/90 font-medium">14:00 A 19:30</span>
+            </div>
+
+            <div class="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2" data-schedule-day="6">
+              <span class="font-semibold tracking-wide text-cream">SÁBADO</span>
+              <div class="sm:text-right font-medium text-cream/90 space-y-0.5">
+                <div>08:30 A 12:00</div>
+                <div class="text-gold-light">13:30 A 19:00</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-9 pt-6 border-t border-gold/30 text-center">
+            <div class="bg-matte/90 border border-gold/60 rounded-2xl p-5 sm:p-6 max-w-xl mx-auto shadow-goldGlow">
+              <p class="font-montserrat font-bold text-xs sm:text-sm tracking-wider uppercase text-gold-light leading-relaxed underline decoration-gold/60 underline-offset-4 mb-4">
+                TAMBIÉN SE HACEN CORTES POR FUERA DE ESOS HORARIOS. NO DUDE EN CONSULTAR.
+              </p>
+              <a href="https://wa.me/595973518399?text=Hola%20Christian%2C%20vi%20los%20horarios%20de%20la%20barber%C3%ADa%20y%20quisiera%20consultar%20por%20un%20turno%20fuera%20de%20horario." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full border border-gold text-cream hover:bg-gold hover:text-matte font-montserrat font-semibold text-xs sm:text-sm transition-all active:scale-95">
+                <i class="fa-brands fa-whatsapp text-whatsapp text-base"></i>
+                <span>Consultar al 0973 518 399</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. CONTACTO, REDES SOCIALES Y PIE DE PÁGINA ==================== -->
+    <footer id="contacto" class="bg-charcoal border-t border-gold/25 pt-14 pb-24 sm:pb-14 px-4 sm:px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-gold/15">
+          
+          <div class="space-y-4">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-matte border border-gold/60 flex items-center justify-center text-gold font-serifDisplay font-bold">
+                CM
+              </div>
+              <div>
+                <h3 class="font-serifDisplay font-bold text-base text-cream tracking-wide">
+                  CHRISTIAN MARTÍNEZ
+                </h3>
+                <p class="text-xs text-gold uppercase tracking-widest">Peluquería y Barbería 💈</p>
+              </div>
+            </div>
+            <p class="text-silver text-sm leading-relaxed">
+              Estilo clásico y moderno con dedicación en cada detalle. Atención en salón y coordinación flexible para que siempre luzcas impecable.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <h4 class="font-serifDisplay font-bold text-sm uppercase tracking-wider text-gold">
+              Contacto y Reservas
+            </h4>
+            <div class="space-y-3">
+              <a href="https://wa.me/595973518399" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 text-cream hover:text-gold transition-colors text-sm">
+                <span class="w-9 h-9 rounded-xl bg-matte border border-gold/30 flex items-center justify-center text-whatsapp">
+                  <i class="fa-brands fa-whatsapp text-base"></i>
+                </span>
+                <div>
+                  <span class="block font-semibold">+595 973 518399</span>
+                  <span class="text-xs text-silver">0973 518 399 · WhatsApp directo</span>
+                </div>
+              </a>
+
+              <button type="button" id="copy-phone-btn" class="inline-flex items-center gap-2 text-xs font-montserrat font-semibold px-3.5 py-2 rounded-xl bg-matte hover:bg-charcoalLight text-gold border border-gold/35 transition-all active:scale-95">
+                <i class="fa-regular fa-copy"></i>
+                <span id="copy-phone-text">Copiar número de teléfono</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <h4 class="font-serifDisplay font-bold text-sm uppercase tracking-wider text-gold">
+              Seguinos en Redes
+            </h4>
+            <div class="space-y-2.5 text-sm">
+              <a href="https://www.instagram.com/chrismartinez.barber" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 p-2.5 rounded-xl bg-matte/70 hover:bg-matte border border-gold/20 hover:border-gold/50 text-cream transition-all">
+                <i class="fa-brands fa-instagram text-gold text-lg w-5 text-center"></i>
+                <div>
+                  <span class="block font-medium">@chrismartinez.barber</span>
+                  <span class="text-[11px] text-silver">También @chrismar.barber</span>
+                </div>
+              </a>
+
+              <a href="https://www.facebook.com/search/top?q=Chrismar%20Barber" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 p-2.5 rounded-xl bg-matte/70 hover:bg-matte border border-gold/20 hover:border-gold/50 text-cream transition-all">
+                <i class="fa-brands fa-facebook text-gold text-lg w-5 text-center"></i>
+                <div>
+                  <span class="block font-medium">Chrismar Barber</span>
+                  <span class="text-[11px] text-silver">Página oficial en Facebook</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-silver">
+          <p>&copy; <span id="current-year"></span> Peluquería y Barbería Christian Martínez. Todos los derechos reservados.</p>
+          <div class="flex items-center gap-3">
+            <p class="text-gold/80">Paraguay · Atención personalizada</p>
+            <button type="button" id="open-private-panel-btn" title="Panel de Turnos y Registro (Propietario)" aria-label="Acceso privado al panel" class="w-7 h-7 rounded-lg flex items-center justify-center text-silver/30 hover:text-gold hover:bg-matte/80 transition-all focus:outline-none">
+              <i class="fa-solid fa-lock text-[11px]"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a href="https://wa.me/595973518399?text=Hola%20Christian%2C%20quisiera%20hacer%20una%20consulta%20sobre%20un%20turno." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-whatsapp hover:brightness-105 text-matte flex items-center justify-center shadow-2xl whatsapp-pulse transition-transform hover:scale-105 active:scale-95">
+      <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+  </div><!-- /#public-site-view -->
+
+
+  <!-- ======================================================================== -->
+  <!--          MÓDULO PRIVADO: TURNOS RESERVADOS + REGISTRO DIARIO             -->
+  <!-- ======================================================================== -->
+  <div id="private-admin-view" class="hidden min-h-screen bg-matte text-cream">
+
+    <!-- ==================== PANTALLA DE ACCESO CON PIN (8399) ==================== -->
+    <div id="reg-pin-gate" class="min-h-screen flex flex-col items-center justify-center px-4 py-10 barber-bg-pattern">
+      <div class="w-full max-w-sm bg-charcoal border border-gold/40 rounded-3xl p-6 sm:p-8 shadow-goldGlow text-center">
+        
+        <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-matte border border-gold/50 flex items-center justify-center text-gold text-xl shadow-goldGlow">
+          <i class="fa-solid fa-lock"></i>
+        </div>
+
+        <p class="font-montserrat text-[11px] font-semibold uppercase tracking-[0.22em] text-gold mb-1">
+          Panel Privado · Propietario
+        </p>
+        <h2 class="font-serifDisplay text-xl sm:text-2xl font-bold text-cream mb-2">
+          Christian Martínez
+        </h2>
+        <p class="text-xs text-silver mb-6">
+          Ingresá el PIN de 4 dígitos para gestionar turnos reservados y el registro diario.
+        </p>
+
+        <div id="reg-pin-dots" class="flex items-center justify-center gap-4 mb-3">
+          <span class="reg-pin-dot w-4 h-4 rounded-full border-2 border-gold/50 bg-matte transition-all"></span>
+          <span class="reg-pin-dot w-4 h-4 rounded-full border-2 border-gold/50 bg-matte transition-all"></span>
+          <span class="reg-pin-dot w-4 h-4 rounded-full border-2 border-gold/50 bg-matte transition-all"></span>
+          <span class="reg-pin-dot w-4 h-4 rounded-full border-2 border-gold/50 bg-matte transition-all"></span>
+        </div>
+
+        <p id="reg-pin-error" class="text-xs text-red-400 font-medium h-5 mb-3 opacity-0 transition-opacity">
+          PIN incorrecto. Intentá nuevamente.
+        </p>
+
+        <div class="grid grid-cols-3 gap-2.5 max-w-[260px] mx-auto mb-6 select-none">
+          <button type="button" data-pin-digit="1" class="reg-pin-key h-14 rounded-2xl bg-matte hover:bg-charcoalLight active:bg-gold active:text-matte border border-gold/25 font-montserrat font-bold text-lg text-cream transition-all">1</button>
+          <button type="button" data-pin-digit="2" class="reg-pin-key h-14 rounded-2xl bg-matte hover:bg-charcoalLight active:bg-gold active:text-matte border border-gold/25 font-montserrat font-bold text-lg text-cream transition-all">2</button>
+          <button type="button" data-pin-digit="3" class="reg-pin-key h-14 rounded-2xl bg-matte hover:bg-charcoalLight active:bg-gold active:text-matte border border-gold/25 font-montserrat font-bold text-lg text-cream transition-all">3</button>
+          <button type="button" data-pin-digit="4" class="reg-pin-key h-14 rounded-2xl bg-matte hover:bg-charcoalLight active:bg-gold active:text-matte border border-gold/25 font-montserrat font-bold text-lg text-cream transition-all">4</button>
+          <button type="button" data-pin-digit="5" class="reg-pin-key h-14 rounded-2xl bg-matte hover:bg-charcoalLight active:bg-gold active:text-matte border border-gold/25 font-montserrat font-bold text-lg text-cream transition-all">5</button>
+          <button type="button" data-pin-digit="6" class="reg-pin-key h-14 rounded-2xl bg-matte hover:bg-charcoalLight active:bg-gold active:text-matte border border-gold/25 font-montserrat font-bold text-lg text-cream transition-all">6</button>
+          <button type="button" data-pin-digit="7" class="reg-pin-key h-14 rounded-2xl bg-matte hover:bg-charcoalLight active:bg-gold active:text-matte border border-gold/25 font-montserrat font-bold text-lg text-cream transition-all">7</button>
+          <button type="button" data-pin-digit="8" class="reg-pin-key h-14 rounded-2xl bg-matte hover:bg-charcoalLight active:bg-gold active:text-matte border border-gold/25 font-montserrat font-bold text-lg text-cream transition-all">8</button>
+          <button type="button" data-pin-digit="9" class="reg-pin-key h-14 rounded-2xl bg-matte hover:bg-charcoalLight active:bg-gold active:text-matte border border-gold/25 font-montserrat font-bold text-lg text-cream transition-all">9</button>
+          <button type="button" id="reg-pin-clear" class="h-14 rounded-2xl bg-matte/60 hover:bg-charcoalLight border border-gold/15 font-montserrat font-semibold text-xs text-silver hover:text-cream transition-all">Limpiar</button>
+          <button type="button" data-pin-digit="0" class="reg-pin-key h-14 rounded-2xl bg-matte hover:bg-charcoalLight active:bg-gold active:text-matte border border-gold/25 font-montserrat font-bold text-lg text-cream transition-all">0</button>
+          <button type="button" id="reg-pin-backspace" aria-label="Borrar dígito" class="h-14 rounded-2xl bg-matte/60 hover:bg-charcoalLight border border-gold/15 text-silver hover:text-gold transition-all flex items-center justify-center">
+            <i class="fa-solid fa-delete-left text-base"></i>
+          </button>
+        </div>
+
+        <button type="button" class="reg-exit-to-public w-full py-3 px-4 rounded-xl bg-matte hover:bg-charcoalLight text-silver hover:text-cream border border-gold/25 font-montserrat font-semibold text-xs transition-all flex items-center justify-center gap-2">
+          <i class="fa-solid fa-arrow-left text-gold"></i>
+          <span>Volver a la vista pública</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ==================== PANEL PRINCIPAL ==================== -->
+    <div id="reg-dashboard" class="hidden pb-16">
+
+      <header class="sticky top-0 z-50 bg-charcoal/95 backdrop-blur-md border-b border-gold/30">
+        <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <div class="w-9 h-9 rounded-xl bg-matte border border-gold/50 flex items-center justify-center text-gold shrink-0">
+              <i class="fa-solid fa-scissors text-sm"></i>
+            </div>
+            <div class="truncate">
+              <h1 class="font-serifDisplay text-sm sm:text-base font-bold text-cream tracking-wide truncate">
+                PANEL PRIVADO <span class="text-gold">CM</span>
+              </h1>
+              <p id="admin-db-mode-badge" class="text-[11px] text-silver truncate">Turnos reservados e ingresos</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 shrink-0">
+            <button type="button" id="reg-lock-btn" title="Bloquear panel con PIN" class="px-2.5 py-2 rounded-xl bg-matte hover:bg-charcoalLight text-silver hover:text-gold border border-gold/25 text-xs transition-all" aria-label="Bloquear panel">
+              <i class="fa-solid fa-lock"></i>
+            </button>
+            <button type="button" class="reg-exit-to-public inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-matte hover:bg-gold text-cream hover:text-matte border border-gold/50 font-montserrat font-semibold text-xs transition-all active:scale-95">
+              <i class="fa-solid fa-globe text-gold"></i>
+              <span>Vista Pública</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="max-w-4xl mx-auto px-4 pt-5 space-y-6">
+
+        <!-- 1. SELECTOR DE FECHA -->
+        <section class="bg-charcoal border border-gold/30 rounded-2xl p-4 shadow-lg">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-2">
+              <button type="button" id="reg-prev-day-btn" aria-label="Día anterior" class="w-10 h-10 rounded-xl bg-matte hover:bg-charcoalLight border border-gold/30 text-gold flex items-center justify-center active:scale-95 transition">
+                <i class="fa-solid fa-chevron-left text-xs"></i>
+              </button>
+
+              <div class="relative">
+                <input type="date" id="reg-date-picker" class="bg-matte border border-gold/45 focus:border-gold rounded-xl px-3 py-2 text-xs sm:text-sm font-montserrat font-semibold text-cream focus:outline-none" />
+              </div>
+
+              <button type="button" id="reg-next-day-btn" aria-label="Día siguiente" class="w-10 h-10 rounded-xl bg-matte hover:bg-charcoalLight border border-gold/30 text-gold flex items-center justify-center active:scale-95 transition">
+                <i class="fa-solid fa-chevron-right text-xs"></i>
+              </button>
+            </div>
+
+            <div class="flex items-center gap-2 ml-auto sm:ml-0">
+              <span id="reg-date-human-label" class="text-xs font-medium text-gold-light"></span>
+              <button type="button" id="reg-today-btn" class="px-3 py-2 rounded-xl bg-gold/15 hover:bg-gold text-gold hover:text-matte border border-gold/45 font-montserrat font-bold text-xs transition-all active:scale-95">
+                Hoy
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. AGENDA DE TURNOS RESERVADOS DEL DÍA (BLOQUEAR / LIBERAR EN D1) -->
+        <section class="bg-charcoal border border-gold/40 rounded-2xl p-4 sm:p-6 shadow-xl space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="font-serifDisplay text-base sm:text-lg font-bold text-cream flex items-center gap-2">
+                <i class="fa-regular fa-calendar-check text-gold text-sm"></i>
+                <span>Turnos Reservados del Día</span>
+              </h2>
+              <p class="text-xs text-silver mt-0.5">Bloqueá horarios tomados por WhatsApp o liberá turnos cancelados.</p>
+            </div>
+            <span id="admin-bookings-count" class="px-2.5 py-1 rounded-full bg-gold/15 border border-gold/35 text-gold font-montserrat font-bold text-xs">
+              0 reservados
+            </span>
+          </div>
+
+          <div id="admin-bookings-list" class="space-y-2"></div>
+
+          <div class="pt-3 border-t border-gold/15">
+            <p class="text-xs font-montserrat font-semibold uppercase tracking-wider text-gold mb-2.5">
+              + Bloquear horario manualmente
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-2.5">
+              <div class="sm:col-span-3">
+                <select id="admin-block-time" class="w-full bg-matte border border-gold/35 focus:border-gold rounded-xl px-3 py-2.5 text-xs sm:text-sm text-cream focus:outline-none"></select>
+              </div>
+              <div class="sm:col-span-4">
+                <select id="admin-block-service" class="w-full bg-matte border border-gold/35 focus:border-gold rounded-xl px-3 py-2.5 text-xs sm:text-sm text-cream focus:outline-none">
+                  <option value="Corte de Cabello">Corte de Cabello (45m)</option>
+                  <option value="Corte + Barba">Corte + Barba (60m)</option>
+                  <option value="Arreglo de Barba">Arreglo de Barba (45m)</option>
+                  <option value="Corte + Cejas">Corte + Cejas (45m)</option>
+                </select>
+              </div>
+              <div class="sm:col-span-3">
+                <input type="text" id="admin-block-client" placeholder="Cliente (opcional)" class="w-full bg-matte border border-gold/35 focus:border-gold rounded-xl px-3 py-2.5 text-xs sm:text-sm text-cream placeholder-silver/45 focus:outline-none" />
+              </div>
+              <div class="sm:col-span-2">
+                <button type="button" id="admin-block-submit-btn" class="w-full h-full py-2.5 px-3 rounded-xl bg-gold hover:brightness-110 text-matte font-montserrat font-bold text-xs transition-all active:scale-95">
+                  Bloquear
+                </button>
+              </div>
+            </div>
+            <p id="admin-block-feedback" class="hidden text-xs mt-2"></p>
+          </div>
+        </section>
+
+        <!-- 3. RESUMEN DE INGRESOS DEL DÍA (KPIs) -->
+        <section class="grid grid-cols-1 sm:grid-cols-12 gap-3.5">
+          <div class="sm:col-span-5 bg-gradient-to-br from-charcoal via-charcoal to-[#221c0c] border border-gold/60 rounded-2xl p-4 sm:p-5 shadow-goldGlow flex flex-col justify-between">
+            <div class="flex items-center justify-between text-xs font-montserrat font-semibold uppercase tracking-wider text-gold mb-1">
+              <span id="reg-kpi-total-label">Total ganado hoy</span>
+              <i class="fa-solid fa-coins"></i>
+            </div>
+            <div class="font-serifDisplay text-2xl sm:text-3xl font-extrabold text-cream tracking-tight" id="reg-kpi-total-amount">
+              Gs. 0
+            </div>
+          </div>
+
+          <div class="sm:col-span-7 bg-charcoal border border-gold/30 rounded-2xl p-4 sm:p-5 shadow-lg flex flex-col justify-between">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-montserrat font-semibold uppercase tracking-wider text-silver">
+                Actividad de la jornada
+              </span>
+              <span id="reg-kpi-count" class="px-2.5 py-0.5 rounded-full bg-gold/15 border border-gold/35 text-gold font-montserrat font-bold text-xs">
+                0 trabajos
+              </span>
+            </div>
+            <p id="reg-kpi-breakdown" class="text-xs sm:text-sm text-cream/90 font-medium leading-relaxed">
+              Sin trabajos registrados en esta fecha.
+            </p>
+          </div>
+        </section>
+
+        <!-- 4. CARGA RÁPIDA DE CADA TRABAJO REALIZADO -->
+        <section class="bg-charcoal border border-gold/40 rounded-2xl p-4 sm:p-6 shadow-2xl">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h2 class="font-serifDisplay text-base sm:text-lg font-bold text-cream flex items-center gap-2">
+              <i class="fa-solid fa-bolt text-gold text-sm"></i>
+              <span>Cargar Trabajo Realizado</span>
+            </h2>
+            <span id="reg-form-date-badge" class="hidden text-[11px] font-montserrat font-semibold px-2.5 py-1 rounded-lg bg-amber-500/15 border border-amber-400/40 text-amber-300">
+              Cargando en fecha anterior
+            </span>
+          </div>
+
+          <div class="mb-4">
+            <label class="block text-xs font-montserrat font-semibold uppercase tracking-wider text-silver mb-2">
+              1. Servicio realizado
+            </label>
+            <div id="reg-service-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+              <button type="button" data-reg-service="Corte de Cabello" class="reg-srv-btn p-3 rounded-xl border text-left text-xs sm:text-sm font-medium transition-all flex items-center gap-2 active:scale-95">
+                <i class="fa-solid fa-scissors text-gold w-4 text-center shrink-0"></i>
+                <span class="leading-tight">Corte de Cabello</span>
+              </button>
+
+              <button type="button" data-reg-service="Corte + Barba" class="reg-srv-btn p-3 rounded-xl border text-left text-xs sm:text-sm font-medium transition-all flex items-center gap-2 active:scale-95">
+                <i class="fa-solid fa-crown text-gold w-4 text-center shrink-0"></i>
+                <span class="leading-tight">Corte + Barba</span>
+              </button>
+
+              <button type="button" data-reg-service="Arreglo de Barba" class="reg-srv-btn p-3 rounded-xl border text-left text-xs sm:text-sm font-medium transition-all flex items-center gap-2 active:scale-95">
+                <i class="fa-solid fa-user-tie text-gold w-4 text-center shrink-0"></i>
+                <span class="leading-tight">Arreglo de Barba</span>
+              </button>
+
+              <button type="button" data-reg-service="Corte + Cejas" class="reg-srv-btn p-3 rounded-xl border text-left text-xs sm:text-sm font-medium transition-all flex items-center gap-2 active:scale-95">
+                <i class="fa-solid fa-eye text-gold w-4 text-center shrink-0"></i>
+                <span class="leading-tight">Corte + Cejas</span>
+              </button>
+
+              <button type="button" data-reg-service="Corte Infantil / Juvenil" class="reg-srv-btn p-3 rounded-xl border text-left text-xs sm:text-sm font-medium transition-all flex items-center gap-2 active:scale-95">
+                <i class="fa-solid fa-child-reaching text-gold w-4 text-center shrink-0"></i>
+                <span class="leading-tight">Corte Infantil / Juvenil</span>
+              </button>
+
+              <button type="button" data-reg-service="Corte Fuera de Horario" class="reg-srv-btn p-3 rounded-xl border text-left text-xs sm:text-sm font-medium transition-all flex items-center gap-2 active:scale-95">
+                <i class="fa-regular fa-clock text-gold w-4 text-center shrink-0"></i>
+                <span class="leading-tight">Corte Fuera de Horario</span>
+              </button>
+
+              <button type="button" data-reg-service="Otro" class="reg-srv-btn col-span-2 sm:col-span-3 p-3 rounded-xl border text-left text-xs sm:text-sm font-medium transition-all flex items-center justify-center gap-2 active:scale-95">
+                <i class="fa-solid fa-plus-circle text-gold w-4 text-center shrink-0"></i>
+                <span class="leading-tight">Otro servicio</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-4">
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <label for="reg-amount-input" class="text-xs font-montserrat font-semibold uppercase tracking-wider text-silver">
+                  2. Monto cobrado (Gs.)
+                </label>
+                <span id="reg-saved-price-hint" class="text-[11px] text-gold/90 hidden">
+                  Último precio recordado
+                </span>
+              </div>
+              <div class="relative">
+                <span class="absolute left-3.5 top-1/2 -translate-y-1/2 font-montserrat font-bold text-sm text-gold">
+                  Gs.
+                </span>
+                <input type="text" id="reg-amount-input" inputmode="numeric" autocomplete="off" placeholder="35.000" class="w-full bg-matte border border-gold/40 focus:border-gold rounded-xl pl-12 pr-4 py-3.5 font-montserrat font-bold text-lg text-cream placeholder-silver/35 focus:outline-none transition-colors" />
+              </div>
+              <div class="flex flex-wrap gap-1.5 mt-2">
+                <button type="button" data-quick-gs="25000" class="reg-quick-gs px-2.5 py-1 rounded-lg bg-matte hover:bg-gold/20 border border-gold/25 text-[11px] font-montserrat font-semibold text-silver hover:text-gold transition">25.000</button>
+                <button type="button" data-quick-gs="30000" class="reg-quick-gs px-2.5 py-1 rounded-lg bg-matte hover:bg-gold/20 border border-gold/25 text-[11px] font-montserrat font-semibold text-silver hover:text-gold transition">30.000</button>
+                <button type="button" data-quick-gs="35000" class="reg-quick-gs px-2.5 py-1 rounded-lg bg-matte hover:bg-gold/20 border border-gold/25 text-[11px] font-montserrat font-semibold text-silver hover:text-gold transition">35.000</button>
+                <button type="button" data-quick-gs="40000" class="reg-quick-gs px-2.5 py-1 rounded-lg bg-matte hover:bg-gold/20 border border-gold/25 text-[11px] font-montserrat font-semibold text-silver hover:text-gold transition">40.000</button>
+                <button type="button" data-quick-gs="50000" class="reg-quick-gs px-2.5 py-1 rounded-lg bg-matte hover:bg-gold/20 border border-gold/25 text-[11px] font-montserrat font-semibold text-silver hover:text-gold transition">50.000</button>
+                <button type="button" data-quick-gs="60000" class="reg-quick-gs px-2.5 py-1 rounded-lg bg-matte hover:bg-gold/20 border border-gold/25 text-[11px] font-montserrat font-semibold text-silver hover:text-gold transition">60.000</button>
+              </div>
+            </div>
+
+            <div>
+              <label for="reg-note-input" class="block text-xs font-montserrat font-semibold uppercase tracking-wider text-silver mb-1.5">
+                3. Cliente o detalle <span class="text-silver/55 font-normal normal-case">(Opcional)</span>
+              </label>
+              <input type="text" id="reg-note-input" placeholder="Ej: Fade bajo, Juan..." class="w-full bg-matte border border-gold/30 focus:border-gold rounded-xl px-4 py-3.5 text-sm text-cream placeholder-silver/40 focus:outline-none transition-colors" />
+            </div>
+          </div>
+
+          <div id="reg-feedback-banner" class="hidden mb-3 p-3 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2"></div>
+
+          <button type="button" id="reg-submit-work-btn" class="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-gold-dark via-gold to-gold-dark hover:brightness-110 text-matte font-montserrat font-extrabold text-sm sm:text-base shadow-goldStrong transition-all flex items-center justify-center gap-2.5 active:scale-95 cursor-pointer">
+            <i class="fa-solid fa-circle-plus text-lg"></i>
+            <span>Registrar Trabajo</span>
+          </button>
+        </section>
+
+        <!-- 5. LISTA CRONOLÓGICA DE TRABAJOS DEL DÍA -->
+        <section class="bg-charcoal border border-gold/30 rounded-2xl p-4 sm:p-6 shadow-lg">
+          <div class="flex items-center justify-between mb-4">
+            <h2 class="font-serifDisplay text-base sm:text-lg font-bold text-cream flex items-center gap-2">
+              <i class="fa-solid fa-list-check text-gold text-sm"></i>
+              <span>Trabajos del Día</span>
+            </h2>
+            <span id="reg-list-date-tag" class="text-xs text-silver"></span>
+          </div>
+
+          <div id="reg-daily-list" class="space-y-2.5"></div>
+        </section>
+
+        <!-- 6. RESPALDO POR WHATSAPP Y DESCARGA CSV -->
+        <section class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+          <button type="button" id="reg-whatsapp-close-btn" class="sm:col-span-8 py-4 px-5 rounded-xl bg-gradient-to-r from-[#1EBE5D] via-whatsapp to-[#1EBE5D] hover:brightness-105 text-matte font-montserrat font-extrabold text-sm shadow-[0_8px_25px_-5px_rgba(37,211,102,0.4)] transition-all flex items-center justify-center gap-2.5 active:scale-95 cursor-pointer">
+            <i class="fa-brands fa-whatsapp text-xl"></i>
+            <span>Enviar cierre del día a mi WhatsApp</span>
+          </button>
+
+          <button type="button" id="reg-export-csv-btn" class="sm:col-span-4 py-4 px-4 rounded-xl bg-charcoal hover:bg-charcoalLight text-gold border border-gold/45 hover:border-gold font-montserrat font-semibold text-xs sm:text-sm transition-all flex items-center justify-center gap-2 active:scale-95 cursor-pointer">
+            <i class="fa-solid fa-file-csv text-base"></i>
+            <span>Descargar CSV</span>
+          </button>
+        </section>
+
+        <!-- 7. COMPARACIÓN DE INGRESOS ENTRE DÍAS + HISTORIAL -->
+        <section class="bg-charcoal border border-gold/30 rounded-2xl p-4 sm:p-6 shadow-lg space-y-5">
+          <div>
+            <h2 class="font-serifDisplay text-base sm:text-lg font-bold text-cream flex items-center gap-2 mb-3">
+              <i class="fa-solid fa-chart-line text-gold text-sm"></i>
+              <span>Comparación Diaria</span>
+            </h2>
+
+            <div id="reg-comparison-card" class="bg-matte border border-gold/25 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <p class="text-xs text-silver mb-0.5" id="reg-comp-subtitle">Comparado con el día anterior</p>
+                <p class="text-xs sm:text-sm text-cream/90" id="reg-comp-prev-summary">Día anterior: Gs. 0 (0 trabajos)</p>
+              </div>
+              <div class="sm:text-right">
+                <span id="reg-comp-badge" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-montserrat font-bold text-xs sm:text-sm bg-charcoal text-silver border border-gold/20">
+                  Gs. 0 (0%)
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="font-montserrat font-bold text-xs uppercase tracking-wider text-gold">
+                Historial Resumido por Fecha
+              </h3>
+              <span class="text-[11px] text-silver">Tocá un día para verlo</span>
+            </div>
+
+            <div class="overflow-x-auto rounded-xl border border-gold/20">
+              <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr class="bg-matte text-silver font-montserrat text-[11px] uppercase tracking-wider border-b border-gold/20">
+                    <th class="py-3 px-3">Fecha</th>
+                    <th class="py-3 px-3">Día</th>
+                    <th class="py-3 px-3 text-center">Trabajos</th>
+                    <th class="py-3 px-3 text-right">Total (Gs.)</th>
+                  </tr>
+                </thead>
+                <tbody id="reg-history-tbody" class="divide-y divide-gold/10 bg-matte/40"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+  </div><!-- /#private-admin-view -->
+
+
+  <!-- ======================================================================== -->
+  <!--        CAPA COMPARTIDA: CLOUDFLARE D1 API + REGLAS DE HORARIOS           -->
+  <!-- ======================================================================== -->
+  <script>
+    (function (window) {
+      'use strict';
+
+      const API_BASE = '/api/bookings';
+      const OWNER_PIN = '8399';
+      const BOOKINGS_FALLBACK_KEY = 'cm_barber_booked_slots_v2';
+
+      // Duración total bloqueada por servicio (incluye colchón de recuperación)
+      const SERVICE_DURATIONS = {
+        'Corte de Cabello': 45,
+        'Corte + Barba': 60,
+        'Arreglo de Barba': 45,
+        'Corte + Cejas': 45,
+        'Corte Infantil / Juvenil': 45,
+        'Corte Fuera de Horario': 45
+      };
+
+      // Horarios oficiales con brechas cada 45 minutos
+      const WEEKLY_SLOTS_BY_DAY_INDEX = {
+        0: {
+          label: 'Domingo: Cerrado (salvo horario especial)',
+          groups: []
+        },
+        1: {
+          label: '14:00 a 19:30 (turnos cada 45 min)',
+          groups: [
+            { title: 'Turno Tarde', slots: ['14:00', '14:45', '15:30', '16:15', '17:00', '17:45', '18:30', '19:15'] }
+          ]
+        },
+        2: {
+          label: '14:00 a 19:30 (turnos cada 45 min)',
+          groups: [
+            { title: 'Turno Tarde', slots: ['14:00', '14:45', '15:30', '16:15', '17:00', '17:45', '18:30', '19:15'] }
+          ]
+        },
+        3: {
+          label: '17:00 a 20:00 (turnos cada 45 min)',
+          groups: [
+            { title: 'Turno Tarde / Noche', slots: ['17:00', '17:45', '18:30', '19:15'] }
+          ]
+        },
+        4: {
+          label: '14:00 a 19:30 (turnos cada 45 min)',
+          groups: [
+            { title: 'Turno Tarde', slots: ['14:00', '14:45', '15:30', '16:15', '17:00', '17:45', '18:30', '19:15'] }
+          ]
+        },
+        5: {
+          label: '14:00 a 19:30 (turnos cada 45 min)',
+          groups: [
+            { title: 'Turno Tarde', slots: ['14:00', '14:45', '15:30', '16:15', '17:00', '17:45', '18:30', '19:15'] }
+          ]
+        },
+        6: {
+          label: '08:30 a 12:00 | 13:30 a 19:00 (cada 45 min)',
+          groups: [
+            { title: 'Turno Mañana (08:30 a 12:00)', slots: ['08:30', '09:15', '10:00', '10:45', '11:30'] },
+            { title: 'Turno Tarde (13:30 a 19:00)', slots: ['13:30', '14:15', '15:00', '15:45', '16:30', '17:15', '18:00', '18:45'] }
+          ]
+        }
+      };
+
+      const DAYS_FULL_ES = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
+      const DAYS_SHORT_ES = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'];
+
+      function timeToMinutes(hhmm) {
+        const [h, m] = String(hhmm).split(':').map(Number);
+        return (h || 0) * 60 + (m || 0);
+      }
+
+      function minutesToTime(totalMin) {
+        const h = String(Math.floor(totalMin / 60)).padStart(2, '0');
+        const m = String(totalMin % 60).padStart(2, '0');
+        return `${h}:${m}`;
+      }
+
+      function getLocalTodayISO() {
+        const now = new Date();
+        return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+      }
+
+      function formatShortDate(isoDate) {
+        const [, m, d] = isoDate.split('-');
+        return `${d}/${m}`;
+      }
+
+      function formatFullDateES(isoDate) {
+        const [y, m, d] = isoDate.split('-').map(Number);
+        const dt = new Date(y, m - 1, d);
+        return `${DAYS_FULL_ES[dt.getDay()]} ${String(d).padStart(2, '0')}/${String(m).padStart(2, '0')}/${y}`;
+      }
+
+      function isSlotConflict(slotHHMM, durationMin, bookingsForDate) {
+        const reqStart = timeToMinutes(slotHHMM);
+        const reqEnd = reqStart + (durationMin || 45);
+
+        return bookingsForDate.some(b => {
+          const bStart = timeToMinutes(b.time);
+          const bEnd = bStart + (Number(b.duration) || 45);
+          return reqStart < bEnd && reqEnd > bStart;
+        });
+      }
+
+      // Generador de enlaces y archivo .ics para recordatorio en calendario del cliente
+      function buildCalendarReminderData(booking) {
+        const [y, m, d] = booking.date.split('-');
+        const [hh, mm] = booking.time.split(':');
+        const startCompact = `${y}${m}${d}T${hh}${mm}00`;
+
+        const endMinutes = timeToMinutes(booking.time) + (Number(booking.duration) || 45);
+        const endHHMM = minutesToTime(endMinutes).replace(':', '');
+        const endCompact = `${y}${m}${d}T${endHHMM}00`;
+
+        const title = `Turno Barbería Christian Martínez - ${booking.service}`;
+        const location = 'Peluquería y Barbería Christian Martínez';
+        const detailsLines = [
+          `Servicio: ${booking.service} (${booking.duration} min)`,
+          `Cliente: ${booking.clientName}`,
+          booking.note ? `Nota: ${booking.note}` : null,
+          'WhatsApp Barbería: +595 973 518399'
+        ].filter(Boolean);
+
+        const googleUrl =
+          `https://calendar.google.com/calendar/render?action=TEMPLATE` +
+          `&text=${encodeURIComponent(title)}` +
+          `&dates=${startCompact}/${endCompact}` +
+          `&ctz=${encodeURIComponent('America/Asuncion')}` +
+          `&details=${encodeURIComponent(detailsLines.join('\n'))}` +
+          `&location=${encodeURIComponent(location)}`;
+
+        const nowUtc = new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+        const icsContent = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Christian Martinez Barber//Turnos//ES',
+          'BEGIN:VEVENT',
+          `UID:cm-barber-${Date.now()}@chirstianmartinezbarber.pages.dev`,
+          `DTSTAMP:${nowUtc}`,
+          `DTSTART;TZID=America/Asuncion:${startCompact}`,
+          `DTEND;TZID=America/Asuncion:${endCompact}`,
+          `SUMMARY:${title}`,
+          `DESCRIPTION:${detailsLines.join('\\n')}`,
+          `LOCATION:${location}`,
+          'BEGIN:VALARM',
+          'TRIGGER:-PT30M',
+          'ACTION:DISPLAY',
+          'DESCRIPTION:Recordatorio de turno en Barbería Christian Martínez',
+          'END:VALARM',
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ].join('\r\n');
+
+        return { googleUrl, icsContent };
+      }
+
+      // Adaptador conectado a Cloudflare D1 (/api/bookings) con respaldo local
+      const BookingStore = {
+        isRemoteConnected: false,
+
+        _readLocal() {
+          try {
+            const raw = localStorage.getItem(BOOKINGS_FALLBACK_KEY);
+            const parsed = raw ? JSON.parse(raw) : [];
+            return Array.isArray(parsed) ? parsed : [];
+          } catch {
+            return [];
+          }
+        },
+
+        _writeLocal(list) {
+          localStorage.setItem(BOOKINGS_FALLBACK_KEY, JSON.stringify(list));
+        },
+
+        async getAll() {
+          try {
+            const res = await fetch(API_BASE, { headers: { Accept: 'application/json' } });
+            if (res.ok) {
+              const data = await res.json();
+              if (Array.isArray(data.bookings)) {
+                this.isRemoteConnected = true;
+                this._writeLocal(data.bookings);
+                return data.bookings;
+              }
+            }
+          } catch {
+            // Si se abre como archivo local sin Pages Functions, usa respaldo local
+          }
+          this.isRemoteConnected = false;
+          return this._readLocal();
+        },
+
+        async add(booking) {
+          const payload = {
+            date: booking.date,
+            time: booking.time,
+            duration: Number(booking.duration) || 45,
+            service: booking.service,
+            clientName: booking.clientName || 'Cliente',
+            note: booking.note || '',
+            source: booking.source || 'web'
+          };
+
+          try {
+            const res = await fetch(API_BASE, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(payload)
+            });
+
+            if (res.status === 409) {
+              const errData = await res.json().catch(() => ({}));
+              const err = new Error(errData.error || 'Ese horario ya fue reservado.');
+              err.code = 'CONFLICT';
+              throw err;
+            }
+
+            if (res.ok) {
+              const data = await res.json();
+              this.isRemoteConnected = true;
+              const current = this._readLocal();
+              current.push(data.booking);
+              this._writeLocal(current);
+              window.dispatchEvent(new CustomEvent('cm-bookings-updated'));
+              return data.booking;
+            }
+          } catch (err) {
+            if (err && err.code === 'CONFLICT') throw err;
+          }
+
+          // Respaldo local (solo cuando no hay backend activo)
+          this.isRemoteConnected = false;
+          const localEntry = {
+            ...payload,
+            id: `${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+            createdAt: Date.now()
+          };
+          const current = this._readLocal();
+          current.push(localEntry);
+          this._writeLocal(current);
+          window.dispatchEvent(new CustomEvent('cm-bookings-updated'));
+          return localEntry;
+        },
+
+        async remove(id) {
+          try {
+            const res = await fetch(`${API_BASE}/${encodeURIComponent(id)}`, {
+              method: 'DELETE',
+              headers: { 'X-Admin-Pin': OWNER_PIN }
+            });
+            if (res.ok) {
+              this.isRemoteConnected = true;
+            }
+          } catch {
+            this.isRemoteConnected = false;
+          }
+
+          const updated = this._readLocal().filter(b => b.id !== id);
+          this._writeLocal(updated);
+          window.dispatchEvent(new CustomEvent('cm-bookings-updated'));
+        }
+      };
+
+      window.CMBookingCore = {
+        SERVICE_DURATIONS,
+        WEEKLY_SLOTS_BY_DAY_INDEX,
+        DAYS_FULL_ES,
+        DAYS_SHORT_ES,
+        timeToMinutes,
+        minutesToTime,
+        getLocalTodayISO,
+        formatShortDate,
+        formatFullDateES,
+        isSlotConflict,
+        buildCalendarReminderData,
+        BookingStore
+      };
+    })(window);
+  </script>
+
+
+  <!-- ======================================================================== -->
+  <!--                     LÓGICA JAVASCRIPT PÚBLICA                            -->
+  <!-- ======================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      const WHATSAPP_NUMBER = '595973518399';
+      const Core = window.CMBookingCore;
+
+      function buildUpcomingDays(count = 11) {
+        const list = [];
+        const todayISO = Core.getLocalTodayISO();
+        const now = new Date();
+        let offset = 0;
+
+        while (list.length < count && offset < 30) {
+          const dt = new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset);
+          const dayIdx = dt.getDay();
+          if (dayIdx !== 0) {
+            const iso = `${dt.getFullYear()}-${String(dt.getMonth() + 1).padStart(2, '0')}-${String(dt.getDate()).padStart(2, '0')}`;
+            let tag = Core.DAYS_SHORT_ES[dayIdx];
+            if (iso === todayISO) tag = `Hoy · ${tag}`;
+            else if (offset === 1) tag = `Mañ · ${tag}`;
+
+            list.push({
+              iso,
+              dayIndex: dayIdx,
+              dayName: Core.DAYS_FULL_ES[dayIdx],
+              shortLabel: tag,
+              dateLabel: Core.formatShortDate(iso)
+            });
+          }
+          offset++;
+        }
+        return list;
+      }
+
+      const upcomingDays = buildUpcomingDays(11);
+
+      const bookingState = {
+        service: 'Corte de Cabello',
+        selectedDateISO: upcomingDays[0].iso,
+        dayIndex: upcomingDays[0].dayIndex,
+        dayName: upcomingDays[0].dayName,
+        isSpecialDay: false,
+        time: '14:00',
+        isCustomTime: false,
+        customTimeText: '',
+        clientName: '',
+        clientNote: '',
+        allBookings: [],
+        lastConfirmedIcs: ''
+      };
+
+      const serviceButtons = document.querySelectorAll('.service-btn');
+      const dayOptionsContainer = document.getElementById('day-options');
+      const selectedServiceLabel = document.getElementById('selected-service-label');
+      const dayScheduleHint = document.getElementById('day-schedule-hint');
+      const slotsLegend = document.getElementById('slots-legend');
+      const standardTimeContainer = document.getElementById('standard-time-container');
+      const timeSlotsGrid = document.getElementById('time-slots-grid');
+      const specialTimeCheckbox = document.getElementById('special-time-checkbox');
+      const customTimeContainer = document.getElementById('custom-time-container');
+      const customTimeInput = document.getElementById('custom-time-input');
+      const clientNameInput = document.getElementById('client-name');
+      const clientNoteInput = document.getElementById('client-note');
+      const whatsappPreview = document.getElementById('whatsapp-preview');
+      const sendWhatsappBtn = document.getElementById('send-whatsapp-btn');
+      const sendWhatsappBtnText = document.getElementById('send-whatsapp-btn-text');
+      const formErrorBox = document.getElementById('form-error-box');
+      const formErrorText = document.getElementById('form-error-text');
+
+      // Elementos del recordatorio en calendario
+      const calendarReminderBox = document.getElementById('calendar-reminder-box');
+      const calendarReminderSummary = document.getElementById('calendar-reminder-summary');
+      const googleCalendarLink = document.getElementById('google-calendar-link');
+      const downloadIcsBtn = document.getElementById('download-ics-btn');
+
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      function updateLiveBusinessStatus() {
+        const badgeText = document.getElementById('live-status-text');
+        const badgeDot = document.getElementById('live-status-dot');
+        if (!badgeText || !badgeDot) return;
+
+        const now = new Date();
+        const dayIndex = now.getDay();
+        const currentMinutes = now.getHours() * 60 + now.getMinutes();
+
+        const scheduleRow = document.querySelector(`[data-schedule-day="${dayIndex}"]`);
+        if (scheduleRow) {
+          scheduleRow.classList.add('bg-gold/10', 'px-3', 'rounded-xl', 'border-l-2', 'border-gold');
+        }
+
+        const rangesByDay = {
+          1: [[14 * 60, 19 * 60 + 30]],
+          2: [[14 * 60, 19 * 60 + 30]],
+          3: [[17 * 60, 20 * 60]],
+          4: [[14 * 60, 19 * 60 + 30]],
+          5: [[14 * 60, 19 * 60 + 30]],
+          6: [[8 * 60 + 30, 12 * 60], [13 * 60 + 30, 19 * 60]],
+          0: []
+        };
+
+        const todayRanges = rangesByDay[dayIndex] || [];
+        let isOpenNow = false;
+        let opensLaterToday = null;
+
+        for (const [start, end] of todayRanges) {
+          if (currentMinutes >= start && currentMinutes <= end) {
+            isOpenNow = true;
+            break;
+          }
+          if (currentMinutes < start && opensLaterToday === null) {
+            opensLaterToday = Core.minutesToTime(start);
+          }
+        }
+
+        if (isOpenNow) {
+          badgeDot.className = 'w-2.5 h-2.5 rounded-full bg-whatsapp animate-pulse';
+          badgeText.textContent = 'Abierto ahora · Reservá tu turno';
+        } else if (opensLaterToday) {
+          badgeDot.className = 'w-2.5 h-2.5 rounded-full bg-gold';
+          badgeText.textContent = `Abre hoy a las ${opensLaterToday} hs`;
+        } else {
+          badgeDot.className = 'w-2.5 h-2.5 rounded-full bg-gold';
+          badgeText.textContent = 'Fuera de horario · Consultá turno especial';
+        }
+      }
+
+      function renderDayButtons() {
+        dayOptionsContainer.innerHTML = '';
+
+        upcomingDays.forEach(d => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          const isSelected = !bookingState.isSpecialDay && bookingState.selectedDateISO === d.iso;
+
+          btn.className = isSelected
+            ? 'py-2.5 px-2 rounded-xl border border-gold bg-gold/15 text-cream font-montserrat text-center transition-all'
+            : 'py-2.5 px-2 rounded-xl border border-gold/25 bg-matte/80 text-silver hover:text-cream hover:border-gold/60 font-montserrat text-center transition-all';
+
+          btn.innerHTML = `
+            <span class="block text-xs font-bold ${isSelected ? 'text-gold-light' : ''}">${d.shortLabel}</span>
+            <span class="block text-[11px] opacity-85">${d.dateLabel}</span>
+          `;
+
+          btn.addEventListener('click', () => {
+            bookingState.isSpecialDay = false;
+            bookingState.selectedDateISO = d.iso;
+            bookingState.dayIndex = d.dayIndex;
+            bookingState.dayName = d.dayName;
+
+            if (bookingState.service !== 'Corte Fuera de Horario') {
+              specialTimeCheckbox.checked = false;
+              bookingState.isCustomTime = false;
+            }
+            hideFormError();
+            renderDayButtons();
+            renderTimeSlots();
+            updateWhatsappPreview();
+          });
+
+          dayOptionsContainer.appendChild(btn);
+        });
+
+        const specialBtn = document.createElement('button');
+        specialBtn.type = 'button';
+        specialBtn.className = bookingState.isSpecialDay
+          ? 'py-2.5 px-2 rounded-xl border border-gold bg-gold/20 text-cream font-montserrat font-bold text-xs text-center transition-all flex flex-col items-center justify-center'
+          : 'py-2.5 px-2 rounded-xl border border-gold/25 bg-matte/80 text-gold hover:border-gold font-montserrat font-semibold text-xs text-center transition-all flex flex-col items-center justify-center';
+
+        specialBtn.innerHTML = `
+          <span><i class="fa-regular fa-calendar-plus mr-1"></i>Otro día</span>
+          <span class="text-[10px] opacity-80">Especial</span>
+        `;
+
+        specialBtn.addEventListener('click', () => {
+          bookingState.isSpecialDay = true;
+          specialTimeCheckbox.checked = true;
+          bookingState.isCustomTime = true;
+          hideFormError();
+          renderDayButtons();
+          renderTimeSlots();
+          updateWhatsappPreview();
+        });
+
+        dayOptionsContainer.appendChild(specialBtn);
+      }
+
+      function renderTimeSlots() {
+        if (bookingState.isSpecialDay) {
+          dayScheduleHint.textContent = 'Horario especial a coordinar';
+          slotsLegend.classList.add('hidden');
+          standardTimeContainer.classList.add('hidden');
+          customTimeContainer.classList.remove('hidden');
+          return;
+        }
+
+        const dayConfig = Core.WEEKLY_SLOTS_BY_DAY_INDEX[bookingState.dayIndex];
+        if (!dayConfig) return;
+
+        dayScheduleHint.textContent = `${bookingState.dayName} ${Core.formatShortDate(bookingState.selectedDateISO)} · ${dayConfig.label}`;
+
+        if (bookingState.isCustomTime) {
+          slotsLegend.classList.add('hidden');
+          standardTimeContainer.classList.add('hidden');
+          customTimeContainer.classList.remove('hidden');
+          return;
+        }
+
+        slotsLegend.classList.remove('hidden');
+        standardTimeContainer.classList.remove('hidden');
+        customTimeContainer.classList.add('hidden');
+        timeSlotsGrid.innerHTML = '';
+
+        const bookingsForDate = bookingState.allBookings.filter(b => b.date === bookingState.selectedDateISO);
+        const requestedDuration = Core.SERVICE_DURATIONS[bookingState.service] || 45;
+
+        const now = new Date();
+        const isToday = bookingState.selectedDateISO === Core.getLocalTodayISO();
+        const nowMinutes = now.getHours() * 60 + now.getMinutes();
+
+        const allSlots = dayConfig.groups.flatMap(g => g.slots);
+        const availableSlots = allSlots.filter(slot => {
+          const isPast = isToday && Core.timeToMinutes(slot) <= nowMinutes;
+          const isReserved = Core.isSlotConflict(slot, requestedDuration, bookingsForDate);
+          return !isPast && !isReserved;
+        });
+
+        if (!availableSlots.includes(bookingState.time)) {
+          bookingState.time = availableSlots.length > 0 ? availableSlots[0] : '';
+        }
+
+        dayConfig.groups.forEach(group => {
+          const groupWrapper = document.createElement('div');
+
+          if (dayConfig.groups.length > 1) {
+            const groupLabel = document.createElement('p');
+            groupLabel.className = 'text-xs font-montserrat font-semibold text-gold-light mb-2';
+            groupLabel.textContent = group.title;
+            groupWrapper.appendChild(groupLabel);
+          }
+
+          const grid = document.createElement('div');
+          grid.className = 'grid grid-cols-2 sm:grid-cols-4 gap-2';
+
+          group.slots.forEach(slot => {
+            const isPast = isToday && Core.timeToMinutes(slot) <= nowMinutes;
+            const isReserved = Core.isSlotConflict(slot, requestedDuration, bookingsForDate);
+            const isBlocked = isPast || isReserved;
+            const isSelected = !isBlocked && slot === bookingState.time;
+
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.disabled = isBlocked;
+
+            if (isReserved) {
+              btn.className = 'py-2.5 px-2 rounded-xl border border-red-500/35 bg-red-950/35 text-red-300/75 font-montserrat text-xs text-center cursor-not-allowed flex flex-col items-center justify-center';
+              btn.innerHTML = `
+                <span class="line-through font-semibold">${slot}</span>
+                <span class="text-[10px] uppercase tracking-wider font-bold text-red-400">Reservado</span>
+              `;
+            } else if (isPast) {
+              btn.className = 'py-2.5 px-2 rounded-xl border border-gold/10 bg-matte/40 text-silver/35 font-montserrat text-xs text-center cursor-not-allowed flex flex-col items-center justify-center';
+              btn.innerHTML = `
+                <span class="line-through">${slot}</span>
+                <span class="text-[10px]">Pasado</span>
+              `;
+            } else if (isSelected) {
+              btn.className = 'py-2.5 px-2 rounded-xl border border-gold bg-gold text-matte font-montserrat font-bold text-xs sm:text-sm shadow-sm transition-all flex flex-col items-center justify-center';
+              btn.innerHTML = `
+                <span>${slot}</span>
+                <span class="text-[10px] font-semibold opacity-90">Seleccionado</span>
+              `;
+            } else {
+              btn.className = 'py-2.5 px-2 rounded-xl border border-gold/25 bg-matte/90 hover:border-gold/60 text-cream/90 font-montserrat font-medium text-xs sm:text-sm transition-all flex flex-col items-center justify-center';
+              btn.innerHTML = `
+                <span>${slot}</span>
+                <span class="text-[10px] text-gold/80">Disponible</span>
+              `;
+            }
+
+            if (!isBlocked) {
+              btn.addEventListener('click', () => {
+                bookingState.time = slot;
+                hideFormError();
+                renderTimeSlots();
+                updateWhatsappPreview();
+              });
+            }
+
+            grid.appendChild(btn);
+          });
+
+          groupWrapper.appendChild(grid);
+          timeSlotsGrid.appendChild(groupWrapper);
+        });
+
+        if (availableSlots.length === 0) {
+          const fullNotice = document.createElement('p');
+          fullNotice.className = 'text-xs text-amber-300 bg-amber-950/50 border border-amber-500/40 rounded-xl p-3 mt-2';
+          fullNotice.innerHTML = '<i class="fa-solid fa-circle-info mr-1.5"></i>No quedan horarios estándar disponibles para este día/servicio. Probá otra fecha o marcá <strong>horario especial</strong>.';
+          timeSlotsGrid.appendChild(fullNotice);
+        }
+      }
+
+      function updateServiceButtonsUI() {
+        const dur = Core.SERVICE_DURATIONS[bookingState.service] || 45;
+        selectedServiceLabel.textContent = `${bookingState.service} (${dur} min)`;
+
+        serviceButtons.forEach(btn => {
+          const isMatch = btn.dataset.service === bookingState.service;
+          const icon = btn.querySelector('.check-icon');
+          if (isMatch) {
+            btn.className = 'service-btn active-option text-left p-3.5 rounded-xl border border-gold bg-gold/15 text-cream transition-all flex items-center justify-between' + (btn.dataset.service === 'Corte Fuera de Horario' ? ' sm:col-span-2' : '');
+            if (icon) icon.className = 'fa-solid fa-circle-check text-gold check-icon';
+          } else {
+            btn.className = 'service-btn text-left p-3.5 rounded-xl border border-gold/25 bg-matte/80 hover:border-gold/60 text-silver hover:text-cream transition-all flex items-center justify-between' + (btn.dataset.service === 'Corte Fuera de Horario' ? ' sm:col-span-2' : '');
+            if (icon) icon.className = 'fa-regular fa-circle text-silver/40 check-icon';
+          }
+        });
+      }
+
+      function buildWhatsappMessage() {
+        const nameDisplay = bookingState.clientName.trim() || '[Tu Nombre]';
+        const noteTrimmed = bookingState.clientNote.trim();
+        const duration = Core.SERVICE_DURATIONS[bookingState.service] || 45;
+
+        let dayText = Core.formatFullDateES(bookingState.selectedDateISO);
+        let timeText = bookingState.time ? `${bookingState.time} hs (${duration} min)` : 'Sin horario libre seleccionado';
+
+        if (bookingState.isCustomTime || bookingState.isSpecialDay) {
+          const customVal = bookingState.customTimeText.trim() || 'A coordinar (fuera de horario habitual)';
+          if (bookingState.isSpecialDay) {
+            dayText = 'A coordinar (Horario especial)';
+            timeText = customVal;
+          } else {
+            timeText = `Horario especial: ${customVal}`;
+          }
+        }
+
+        let message = `Hola Christian, quiero reservar un turno en la barbería:\n`;
+        message += `• *Servicio:* ${bookingState.service}\n`;
+        message += `• *Día:* ${dayText}\n`;
+        message += `• *Hora:* ${timeText}\n`;
+        message += `• *Nombre:* ${nameDisplay}`;
+
+        if (noteTrimmed) {
+          message += `\n• *Nota / Estilo:* ${noteTrimmed}`;
+        }
+
+        return message;
+      }
+
+      function updateWhatsappPreview() {
+        whatsappPreview.textContent = buildWhatsappMessage();
+      }
+
+      window.selectServiceAndScroll = function (serviceName, defaultNote = '', forceSpecial = false) {
+        bookingState.service = serviceName;
+        if (defaultNote && !clientNoteInput.value.trim()) {
+          clientNoteInput.value = defaultNote;
+          bookingState.clientNote = defaultNote;
+        }
+        if (forceSpecial) {
+          bookingState.isSpecialDay = true;
+          bookingState.isCustomTime = true;
+          specialTimeCheckbox.checked = true;
+        }
+        updateServiceButtonsUI();
+        renderDayButtons();
+        renderTimeSlots();
+        updateWhatsappPreview();
+
+        const target = document.getElementById('reservar');
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      };
+
+      serviceButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          bookingState.service = btn.dataset.service;
+          if (bookingState.service === 'Corte Fuera de Horario') {
+            specialTimeCheckbox.checked = true;
+            bookingState.isCustomTime = true;
+          }
+          hideFormError();
+          updateServiceButtonsUI();
+          renderTimeSlots();
+          updateWhatsappPreview();
+        });
+      });
+
+      specialTimeCheckbox.addEventListener('change', (e) => {
+        bookingState.isCustomTime = e.target.checked;
+        if (!e.target.checked && bookingState.isSpecialDay) {
+          bookingState.isSpecialDay = false;
+          renderDayButtons();
+        }
+        hideFormError();
+        renderTimeSlots();
+        updateWhatsappPreview();
+      });
+
+      customTimeInput.addEventListener('input', (e) => {
+        bookingState.customTimeText = e.target.value;
+        hideFormError();
+        updateWhatsappPreview();
+      });
+
+      clientNameInput.addEventListener('input', (e) => {
+        bookingState.clientName = e.target.value;
+        hideFormError();
+        updateWhatsappPreview();
+      });
+
+      clientNoteInput.addEventListener('input', (e) => {
+        bookingState.clientNote = e.target.value;
+        updateWhatsappPreview();
+      });
+
+      function showFormError(msg) {
+        formErrorText.textContent = msg;
+        formErrorBox.classList.remove('hidden');
+      }
+
+      function hideFormError() {
+        formErrorBox.classList.add('hidden');
+      }
+
+      // Descarga de archivo .ics para calendario nativo del teléfono
+      downloadIcsBtn.addEventListener('click', () => {
+        if (!bookingState.lastConfirmedIcs) return;
+        const blob = new Blob([bookingState.lastConfirmedIcs], { type: 'text/calendar;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'turno-barberia-christian-martinez.ics';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      });
+
+      // Confirmar reserva en Cloudflare D1 + mostrar recordatorio + abrir WhatsApp
+      sendWhatsappBtn.addEventListener('click', async () => {
+        const nameVal = bookingState.clientName.trim();
+        if (!nameVal) {
+          showFormError('Por favor ingresá tu nombre para que Christian sepa quién reserva el turno.');
+          clientNameInput.focus();
+          return;
+        }
+
+        if (bookingState.isCustomTime && !bookingState.customTimeText.trim()) {
+          showFormError('Por favor indicá el día y horario aproximado que necesitás.');
+          customTimeInput.focus();
+          return;
+        }
+
+        const finalMessage = buildWhatsappMessage();
+        const encodedText = encodeURIComponent(finalMessage);
+        const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodedText}`;
+
+        if (!bookingState.isCustomTime && !bookingState.isSpecialDay) {
+          if (!bookingState.time) {
+            showFormError('No hay un horario seleccionado disponible. Elegí otro horario o fecha.');
+            return;
+          }
+
+          const duration = Core.SERVICE_DURATIONS[bookingState.service] || 45;
+          const selectedTimeSnapshot = bookingState.time;
+          const selectedDateSnapshot = bookingState.selectedDateISO;
+          const selectedServiceSnapshot = bookingState.service;
+          const selectedNoteSnapshot = bookingState.clientNote.trim();
+
+          sendWhatsappBtn.disabled = true;
+          sendWhatsappBtnText.textContent = 'Reservando turno...';
+
+          try {
+            const savedBooking = await Core.BookingStore.add({
+              date: selectedDateSnapshot,
+              time: selectedTimeSnapshot,
+              duration: duration,
+              service: selectedServiceSnapshot,
+              clientName: nameVal,
+              note: selectedNoteSnapshot,
+              source: 'web'
+            });
+
+            // Preparar botones de recordatorio en calendario para el cliente
+            const reminderData = Core.buildCalendarReminderData(savedBooking);
+            googleCalendarLink.href = reminderData.googleUrl;
+            bookingState.lastConfirmedIcs = reminderData.icsContent;
+            calendarReminderSummary.textContent = `${selectedServiceSnapshot} · ${Core.formatFullDateES(selectedDateSnapshot)} a las ${selectedTimeSnapshot} hs`;
+            calendarReminderBox.classList.remove('hidden');
+          } catch (err) {
+            showFormError(err.message || 'Ese horario acaba de ser reservado. Elegí otro disponible.');
+            await syncBookingsAndRender();
+            sendWhatsappBtn.disabled = false;
+            sendWhatsappBtnText.textContent = 'Reservar y Enviar por WhatsApp';
+            return;
+          }
+
+          sendWhatsappBtn.disabled = false;
+          sendWhatsappBtnText.textContent = 'Reservar y Enviar por WhatsApp';
+        }
+
+        hideFormError();
+        await syncBookingsAndRender();
+        window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+      });
+
+      const copyPhoneBtn = document.getElementById('copy-phone-btn');
+      const copyPhoneText = document.getElementById('copy-phone-text');
+      if (copyPhoneBtn) {
+        copyPhoneBtn.addEventListener('click', () => {
+          const phoneStr = '+595 973 518399';
+          const tempInput = document.createElement('input');
+          tempInput.value = phoneStr;
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          try {
+            document.execCommand('copy');
+            copyPhoneText.textContent = '¡Número copiado! (+595 973 518399)';
+            setTimeout(() => {
+              copyPhoneText.textContent = 'Copiar número de teléfono';
+            }, 2500);
+          } catch {
+            copyPhoneText.textContent = phoneStr;
+          }
+          document.body.removeChild(tempInput);
+        });
+      }
+
+      async function syncBookingsAndRender() {
+        bookingState.allBookings = await Core.BookingStore.getAll();
+        renderTimeSlots();
+        updateWhatsappPreview();
+      }
+
+      window.addEventListener('cm-bookings-updated', () => {
+        syncBookingsAndRender();
+      });
+
+      // Sincronización periódica cada 20s y al volver a la pestaña
+      setInterval(() => {
+        if (!document.hidden) {
+          syncBookingsAndRender();
+        }
+      }, 20000);
+
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden) {
+          syncBookingsAndRender();
+        }
+      });
+
+      // Inicialización
+      updateLiveBusinessStatus();
+      updateServiceButtonsUI();
+      renderDayButtons();
+      syncBookingsAndRender();
+    })();
+  </script>
+
+
+  <!-- ======================================================================== -->
+  <!--         LÓGICA JAVASCRIPT DEL MÓDULO PRIVADO (TURNOS + CAJA DIARIA)      -->
+  <!-- ======================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      const Core = window.CMBookingCore;
+      const OWNER_PIN = '8399';
+      const OWNER_WHATSAPP = '595973518399';
+      const STORAGE_AUTH_KEY = 'cm_barber_private_auth_v1';
+      const STORAGE_RECORDS_KEY = 'cm_barber_daily_records_v1';
+      const STORAGE_PRICES_KEY = 'cm_barber_service_prices_v1';
+
+      const DAYS_ES = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
+      const MONTHS_ES = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'];
+
+      function getLocalTodayISO() {
+        return Core.getLocalTodayISO();
+      }
+
+      function getCurrentTimeHHMM() {
+        const now = new Date();
+        return `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+      }
+
+      function shiftDateISO(isoDate, deltaDays) {
+        const [y, m, d] = isoDate.split('-').map(Number);
+        const dt = new Date(y, m - 1, d + deltaDays);
+        return `${dt.getFullYear()}-${String(dt.getMonth() + 1).padStart(2, '0')}-${String(dt.getDate()).padStart(2, '0')}`;
+      }
+
+      function getDayIndexFromISO(isoDate) {
+        const [y, m, d] = isoDate.split('-').map(Number);
+        return new Date(y, m - 1, d).getDay();
+      }
+
+      function getDayNameFromISO(isoDate) {
+        return DAYS_ES[getDayIndexFromISO(isoDate)];
+      }
+
+      function formatDisplayDate(isoDate) {
+        const [y, m, d] = isoDate.split('-').map(Number);
+        return `${String(d).padStart(2, '0')}/${String(m).padStart(2, '0')}/${y}`;
+      }
+
+      function formatLongDateES(isoDate) {
+        const [y, m, d] = isoDate.split('-').map(Number);
+        const dt = new Date(y, m - 1, d);
+        return `${DAYS_ES[dt.getDay()]} ${d} de ${MONTHS_ES[m - 1]}`;
+      }
+
+      function formatGsNumber(val) {
+        const num = Math.round(Number(val) || 0);
+        return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+      }
+
+      function parseGsString(str) {
+        const digits = String(str || '').replace(/\D/g, '');
+        return digits ? parseInt(digits, 10) : 0;
+      }
+
+      function loadRecords() {
+        try {
+          const raw = localStorage.getItem(STORAGE_RECORDS_KEY);
+          const parsed = raw ? JSON.parse(raw) : [];
+          return Array.isArray(parsed) ? parsed : [];
+        } catch {
+          return [];
+        }
+      }
+
+      function saveRecords(records) {
+        localStorage.setItem(STORAGE_RECORDS_KEY, JSON.stringify(records));
+      }
+
+      function loadSavedPrices() {
+        try {
+          const raw = localStorage.getItem(STORAGE_PRICES_KEY);
+          const parsed = raw ? JSON.parse(raw) : {};
+          return parsed && typeof parsed === 'object' ? parsed : {};
+        } catch {
+          return {};
+        }
+      }
+
+      function saveServicePrice(service, amount) {
+        if (!service || amount <= 0) return;
+        const prices = loadSavedPrices();
+        prices[service] = amount;
+        localStorage.setItem(STORAGE_PRICES_KEY, JSON.stringify(prices));
+      }
+
+      function isAuthenticated() {
+        return localStorage.getItem(STORAGE_AUTH_KEY) === 'true';
+      }
+
+      function setAuthenticated(flag) {
+        if (flag) {
+          localStorage.setItem(STORAGE_AUTH_KEY, 'true');
+        } else {
+          localStorage.removeItem(STORAGE_AUTH_KEY);
+        }
+      }
+
+      const regState = {
+        pinBuffer: '',
+        selectedDate: getLocalTodayISO(),
+        selectedService: 'Corte de Cabello',
+        pendingDeleteId: null,
+        pendingDeleteTimer: null,
+        pendingCancelBookingId: null,
+        pendingCancelBookingTimer: null
+      };
+
+      const publicSiteView = document.getElementById('public-site-view');
+      const privateAdminView = document.getElementById('private-admin-view');
+      const pinGate = document.getElementById('reg-pin-gate');
+      const dashboard = document.getElementById('reg-dashboard');
+      const pinDotsContainer = document.getElementById('reg-pin-dots');
+      const pinDots = document.querySelectorAll('.reg-pin-dot');
+      const pinError = document.getElementById('reg-pin-error');
+      const adminDbModeBadge = document.getElementById('admin-db-mode-badge');
+
+      const openPrivateBtn = document.getElementById('open-private-panel-btn');
+      const exitButtons = document.querySelectorAll('.reg-exit-to-public');
+      const lockBtn = document.getElementById('reg-lock-btn');
+
+      const datePicker = document.getElementById('reg-date-picker');
+      const prevDayBtn = document.getElementById('reg-prev-day-btn');
+      const nextDayBtn = document.getElementById('reg-next-day-btn');
+      const todayBtn = document.getElementById('reg-today-btn');
+      const dateHumanLabel = document.getElementById('reg-date-human-label');
+      const formDateBadge = document.getElementById('reg-form-date-badge');
+
+      const adminBookingsCount = document.getElementById('admin-bookings-count');
+      const adminBookingsList = document.getElementById('admin-bookings-list');
+      const adminBlockTimeSelect = document.getElementById('admin-block-time');
+      const adminBlockServiceSelect = document.getElementById('admin-block-service');
+      const adminBlockClientInput = document.getElementById('admin-block-client');
+      const adminBlockSubmitBtn = document.getElementById('admin-block-submit-btn');
+      const adminBlockFeedback = document.getElementById('admin-block-feedback');
+
+      const kpiTotalLabel = document.getElementById('reg-kpi-total-label');
+      const kpiTotalAmount = document.getElementById('reg-kpi-total-amount');
+      const kpiCount = document.getElementById('reg-kpi-count');
+      const kpiBreakdown = document.getElementById('reg-kpi-breakdown');
+
+      const serviceBtns = document.querySelectorAll('.reg-srv-btn');
+      const amountInput = document.getElementById('reg-amount-input');
+      const savedPriceHint = document.getElementById('reg-saved-price-hint');
+      const quickGsBtns = document.querySelectorAll('.reg-quick-gs');
+      const noteInput = document.getElementById('reg-note-input');
+      const feedbackBanner = document.getElementById('reg-feedback-banner');
+      const submitWorkBtn = document.getElementById('reg-submit-work-btn');
+
+      const listDateTag = document.getElementById('reg-list-date-tag');
+      const dailyList = document.getElementById('reg-daily-list');
+
+      const whatsappCloseBtn = document.getElementById('reg-whatsapp-close-btn');
+      const exportCsvBtn = document.getElementById('reg-export-csv-btn');
+
+      const compSubtitle = document.getElementById('reg-comp-subtitle');
+      const compPrevSummary = document.getElementById('reg-comp-prev-summary');
+      const compBadge = document.getElementById('reg-comp-badge');
+      const historyTbody = document.getElementById('reg-history-tbody');
+
+      function openPrivateModule() {
+        publicSiteView.classList.add('hidden');
+        privateAdminView.classList.remove('hidden');
+        window.scrollTo({ top: 0, behavior: 'instant' });
+
+        if (isAuthenticated()) {
+          showDashboard();
+        } else {
+          showPinGate();
+        }
+      }
+
+      function closePrivateModule() {
+        privateAdminView.classList.add('hidden');
+        publicSiteView.classList.remove('hidden');
+        regState.pinBuffer = '';
+        updatePinDotsUI();
+        if (window.location.hash === '#registro') {
+          history.replaceState(null, '', window.location.pathname + window.location.search);
+        }
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }
+
+      function showPinGate() {
+        regState.pinBuffer = '';
+        updatePinDotsUI();
+        pinError.classList.add('opacity-0');
+        dashboard.classList.add('hidden');
+        pinGate.classList.remove('hidden');
+      }
+
+      function showDashboard() {
+        pinGate.classList.add('hidden');
+        dashboard.classList.remove('hidden');
+        regState.selectedDate = getLocalTodayISO();
+        datePicker.value = regState.selectedDate;
+        selectRegService(regState.selectedService);
+        refreshDashboard();
+      }
+
+      function updatePinDotsUI() {
+        pinDots.forEach((dot, idx) => {
+          if (idx < regState.pinBuffer.length) {
+            dot.className = 'reg-pin-dot w-4 h-4 rounded-full border-2 border-gold bg-gold shadow-goldGlow transition-all scale-110';
+          } else {
+            dot.className = 'reg-pin-dot w-4 h-4 rounded-full border-2 border-gold/50 bg-matte transition-all';
+          }
+        });
+      }
+
+      function handlePinDigit(digit) {
+        if (pinGate.classList.contains('hidden')) return;
+        if (regState.pinBuffer.length >= 4) return;
+
+        pinError.classList.add('opacity-0');
+        regState.pinBuffer += String(digit);
+        updatePinDotsUI();
+
+        if (regState.pinBuffer.length === 4) {
+          if (regState.pinBuffer === OWNER_PIN) {
+            setAuthenticated(true);
+            setTimeout(() => {
+              showDashboard();
+            }, 140);
+          } else {
+            pinError.classList.remove('opacity-0');
+            pinDotsContainer.classList.remove('pin-shake');
+            void pinDotsContainer.offsetWidth;
+            pinDotsContainer.classList.add('pin-shake');
+            setTimeout(() => {
+              regState.pinBuffer = '';
+              updatePinDotsUI();
+            }, 350);
+          }
+        }
+      }
+
+      document.querySelectorAll('.reg-pin-key').forEach(btn => {
+        btn.addEventListener('click', () => handlePinDigit(btn.dataset.pinDigit));
+      });
+
+      document.getElementById('reg-pin-backspace').addEventListener('click', () => {
+        regState.pinBuffer = regState.pinBuffer.slice(0, -1);
+        updatePinDotsUI();
+      });
+
+      document.getElementById('reg-pin-clear').addEventListener('click', () => {
+        regState.pinBuffer = '';
+        pinError.classList.add('opacity-0');
+        updatePinDotsUI();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (privateAdminView.classList.contains('hidden') || pinGate.classList.contains('hidden')) return;
+        if (/^[0-9]$/.test(e.key)) {
+          handlePinDigit(e.key);
+        } else if (e.key === 'Backspace') {
+          regState.pinBuffer = regState.pinBuffer.slice(0, -1);
+          updatePinDotsUI();
+        } else if (e.key === 'Escape') {
+          closePrivateModule();
+        }
+      });
+
+      // ==================== GESTIÓN DE TURNOS RESERVADOS EN D1 ====================
+      async function renderAdminBookingsSection(selDate) {
+        const allBookings = await Core.BookingStore.getAll();
+        if (adminDbModeBadge) {
+          adminDbModeBadge.textContent = Core.BookingStore.isRemoteConnected
+            ? 'Sincronizado con Cloudflare D1'
+            : 'Turnos reservados e ingresos (Modo local)';
+        }
+
+        const dayBookings = allBookings
+          .filter(b => b.date === selDate)
+          .sort((a, b) => Core.timeToMinutes(a.time) - Core.timeToMinutes(b.time));
+
+        adminBookingsCount.textContent = dayBookings.length === 1 ? '1 reservado' : `${dayBookings.length} reservados`;
+        adminBookingsList.innerHTML = '';
+
+        if (dayBookings.length === 0) {
+          const empty = document.createElement('div');
+          empty.className = 'text-center py-4 px-3 rounded-xl bg-matte/70 border border-dashed border-gold/20 text-silver text-xs';
+          empty.textContent = 'No hay turnos reservados para esta fecha.';
+          adminBookingsList.appendChild(empty);
+        } else {
+          dayBookings.forEach(b => {
+            const endMin = Core.timeToMinutes(b.time) + (Number(b.duration) || 45);
+            const endTime = Core.minutesToTime(endMin);
+
+            const card = document.createElement('div');
+            card.className = 'bg-matte border border-gold/25 rounded-xl p-3 flex items-center justify-between gap-3';
+
+            const info = document.createElement('div');
+            info.className = 'min-w-0 flex-1';
+            info.innerHTML = `
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2 py-0.5 rounded bg-gold/15 border border-gold/35 text-gold font-montserrat font-bold text-xs">
+                  ${b.time} – ${endTime} hs
+                </span>
+                <span class="text-xs sm:text-sm font-bold text-cream truncate">${b.clientName || 'Cliente'}</span>
+                <span class="text-[11px] text-silver">· ${b.service}</span>
+              </div>
+              ${b.note ? `<p class="text-[11px] text-silver/80 mt-0.5 truncate">${b.note}</p>` : ''}
+            `;
+
+            const freeBtn = document.createElement('button');
+            freeBtn.type = 'button';
+            const isArmed = regState.pendingCancelBookingId === b.id;
+            freeBtn.className = isArmed
+              ? 'px-2.5 py-1.5 rounded-lg bg-red-600 text-white font-montserrat font-bold text-[11px] shrink-0 transition-all'
+              : 'px-2.5 py-1.5 rounded-lg bg-charcoal hover:bg-red-950/70 text-silver hover:text-red-300 border border-gold/20 font-montserrat font-semibold text-[11px] shrink-0 transition-all';
+            freeBtn.textContent = isArmed ? '¿Liberar?' : 'Liberar turno';
+
+            freeBtn.addEventListener('click', async () => {
+              if (regState.pendingCancelBookingId === b.id) {
+                clearTimeout(regState.pendingCancelBookingTimer);
+                regState.pendingCancelBookingId = null;
+                await Core.BookingStore.remove(b.id);
+                renderAdminBookingsSection(selDate);
+              } else {
+                clearTimeout(regState.pendingCancelBookingTimer);
+                regState.pendingCancelBookingId = b.id;
+                renderAdminBookingsSection(selDate);
+                regState.pendingCancelBookingTimer = setTimeout(() => {
+                  regState.pendingCancelBookingId = null;
+                  renderAdminBookingsSection(selDate);
+                }, 3000);
+              }
+            });
+
+            card.appendChild(info);
+            card.appendChild(freeBtn);
+            adminBookingsList.appendChild(card);
+          });
+        }
+
+        const dayIdx = getDayIndexFromISO(selDate);
+        const dayCfg = Core.WEEKLY_SLOTS_BY_DAY_INDEX[dayIdx];
+        const slots = dayCfg && dayCfg.groups.length > 0
+          ? dayCfg.groups.flatMap(g => g.slots)
+          : ['09:00', '09:45', '10:30', '11:15', '14:00', '14:45', '15:30', '16:15', '17:00', '17:45', '18:30', '19:15'];
+
+        adminBlockTimeSelect.innerHTML = '';
+        slots.forEach(s => {
+          const opt = document.createElement('option');
+          opt.value = s;
+          opt.textContent = `${s} hs`;
+          adminBlockTimeSelect.appendChild(opt);
+        });
+      }
+
+      adminBlockSubmitBtn.addEventListener('click', async () => {
+        const selDate = regState.selectedDate;
+        const time = adminBlockTimeSelect.value;
+        const service = adminBlockServiceSelect.value;
+        const duration = Core.SERVICE_DURATIONS[service] || 45;
+        const clientName = adminBlockClientInput.value.trim() || 'Reservado (WhatsApp / Salón)';
+
+        try {
+          await Core.BookingStore.add({
+            date: selDate,
+            time,
+            duration,
+            service,
+            clientName,
+            source: 'admin'
+          });
+
+          adminBlockClientInput.value = '';
+          adminBlockFeedback.textContent = `Horario ${time} hs bloqueado correctamente.`;
+          adminBlockFeedback.className = 'text-xs mt-2 text-emerald-400';
+          adminBlockFeedback.classList.remove('hidden');
+          setTimeout(() => adminBlockFeedback.classList.add('hidden'), 2500);
+          renderAdminBookingsSection(selDate);
+        } catch (err) {
+          adminBlockFeedback.textContent = err.message || 'Ese horario ya está ocupado o se superpone con otro turno.';
+          adminBlockFeedback.className = 'text-xs mt-2 text-red-400';
+          adminBlockFeedback.classList.remove('hidden');
+        }
+      });
+
+      function selectRegService(serviceName) {
+        regState.selectedService = serviceName;
+
+        serviceBtns.forEach(btn => {
+          const isSelected = btn.dataset.regService === serviceName;
+          const isOtro = btn.dataset.regService === 'Otro';
+          const baseSpan = isOtro ? ' col-span-2 sm:col-span-3 justify-center' : '';
+
+          if (isSelected) {
+            btn.className = `reg-srv-btn p-3 rounded-xl border border-gold bg-gold/20 text-cream text-left text-xs sm:text-sm font-bold shadow-sm transition-all flex items-center gap-2 active:scale-95${baseSpan}`;
+          } else {
+            btn.className = `reg-srv-btn p-3 rounded-xl border border-gold/25 bg-matte/90 hover:border-gold/60 text-silver hover:text-cream text-left text-xs sm:text-sm font-medium transition-all flex items-center gap-2 active:scale-95${baseSpan}`;
+          }
+        });
+
+        const savedPrices = loadSavedPrices();
+        const remembered = savedPrices[serviceName];
+        if (remembered && remembered > 0) {
+          amountInput.value = formatGsNumber(remembered);
+          savedPriceHint.classList.remove('hidden');
+        } else {
+          amountInput.value = '';
+          savedPriceHint.classList.add('hidden');
+        }
+      }
+
+      serviceBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          hideFeedback();
+          selectRegService(btn.dataset.regService);
+        });
+      });
+
+      amountInput.addEventListener('input', (e) => {
+        hideFeedback();
+        savedPriceHint.classList.add('hidden');
+        const numericVal = parseGsString(e.target.value);
+        e.target.value = numericVal > 0 ? formatGsNumber(numericVal) : '';
+      });
+
+      quickGsBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          hideFeedback();
+          savedPriceHint.classList.add('hidden');
+          const val = parseInt(btn.dataset.quickGs, 10);
+          amountInput.value = formatGsNumber(val);
+        });
+      });
+
+      function showFeedback(text, isError = false) {
+        feedbackBanner.textContent = '';
+        const icon = document.createElement('i');
+        icon.className = isError ? 'fa-solid fa-circle-exclamation shrink-0' : 'fa-solid fa-circle-check shrink-0';
+        const span = document.createElement('span');
+        span.textContent = text;
+        feedbackBanner.appendChild(icon);
+        feedbackBanner.appendChild(span);
+
+        feedbackBanner.className = isError
+          ? 'mb-3 p-3 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2 bg-red-950/70 border border-red-500/60 text-red-200'
+          : 'mb-3 p-3 rounded-xl text-xs sm:text-sm font-medium flex items-center gap-2 bg-emerald-950/70 border border-emerald-500/50 text-emerald-200';
+        feedbackBanner.classList.remove('hidden');
+      }
+
+      function hideFeedback() {
+        feedbackBanner.classList.add('hidden');
+      }
+
+      submitWorkBtn.addEventListener('click', () => {
+        const amount = parseGsString(amountInput.value);
+        if (amount <= 0) {
+          showFeedback('Ingresá un monto válido en Guaraníes para registrar el trabajo.', true);
+          amountInput.focus();
+          return;
+        }
+
+        const note = noteInput.value.trim();
+        const nowTime = getCurrentTimeHHMM();
+
+        const newEntry = {
+          id: `${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+          date: regState.selectedDate,
+          time: nowTime,
+          service: regState.selectedService,
+          note: note,
+          amount: amount,
+          createdAt: Date.now()
+        };
+
+        const records = loadRecords();
+        records.push(newEntry);
+        saveRecords(records);
+
+        saveServicePrice(regState.selectedService, amount);
+        savedPriceHint.classList.remove('hidden');
+
+        noteInput.value = '';
+        showFeedback(`Registrado: ${newEntry.service} · Gs. ${formatGsNumber(amount)}`, false);
+
+        refreshDashboard();
+      });
+
+      function buildServiceBreakdownText(dayRecords) {
+        if (!dayRecords || dayRecords.length === 0) {
+          return 'Sin trabajos registrados en esta fecha.';
+        }
+
+        const counts = new Map();
+        dayRecords.forEach(item => {
+          counts.set(item.service, (counts.get(item.service) || 0) + 1);
+        });
+
+        const parts = [];
+        counts.forEach((count, service) => {
+          if (service === 'Corte de Cabello') {
+            parts.push(count === 1 ? '1 Corte' : `${count} Cortes`);
+          } else if (service === 'Arreglo de Barba') {
+            parts.push(count === 1 ? '1 Barba' : `${count} Barbas`);
+          } else if (service === 'Corte Infantil / Juvenil') {
+            parts.push(count === 1 ? '1 Infantil/Juvenil' : `${count} Infantiles/Juveniles`);
+          } else if (service === 'Otro') {
+            parts.push(count === 1 ? '1 Otro' : `${count} Otros`);
+          } else {
+            parts.push(`${count} ${service}`);
+          }
+        });
+
+        return parts.join(' · ');
+      }
+
+      function refreshDashboard() {
+        const allRecords = loadRecords();
+        const todayISO = getLocalTodayISO();
+        const selDate = regState.selectedDate;
+        const isToday = selDate === todayISO;
+
+        datePicker.value = selDate;
+        const dayName = getDayNameFromISO(selDate);
+        dateHumanLabel.textContent = isToday ? `${dayName} (Hoy)` : `${dayName} · ${formatDisplayDate(selDate)}`;
+        listDateTag.textContent = formatLongDateES(selDate);
+
+        if (isToday) {
+          kpiTotalLabel.textContent = 'Total ganado hoy';
+          formDateBadge.classList.add('hidden');
+          todayBtn.className = 'px-3 py-2 rounded-xl bg-gold text-matte border border-gold font-montserrat font-bold text-xs transition-all';
+        } else {
+          kpiTotalLabel.textContent = `Total del ${formatDisplayDate(selDate)}`;
+          formDateBadge.textContent = `Cargando en: ${dayName} ${formatDisplayDate(selDate)}`;
+          formDateBadge.classList.remove('hidden');
+          todayBtn.className = 'px-3 py-2 rounded-xl bg-gold/15 hover:bg-gold text-gold hover:text-matte border border-gold/45 font-montserrat font-bold text-xs transition-all active:scale-95';
+        }
+
+        renderAdminBookingsSection(selDate);
+
+        const dayRecords = allRecords
+          .filter(r => r.date === selDate)
+          .sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0));
+
+        const dayTotal = dayRecords.reduce((acc, r) => acc + (Number(r.amount) || 0), 0);
+        const dayCount = dayRecords.length;
+
+        kpiTotalAmount.textContent = `Gs. ${formatGsNumber(dayTotal)}`;
+        kpiCount.textContent = dayCount === 1 ? '1 trabajo' : `${dayCount} trabajos`;
+        kpiBreakdown.textContent = buildServiceBreakdownText(dayRecords);
+
+        renderDailyList(dayRecords);
+        renderDailyComparison(allRecords, selDate, dayTotal);
+        renderHistoryTable(allRecords, selDate);
+      }
+
+      function renderDailyList(dayRecords) {
+        dailyList.innerHTML = '';
+
+        if (dayRecords.length === 0) {
+          const emptyDiv = document.createElement('div');
+          emptyDiv.className = 'text-center py-8 px-4 rounded-xl bg-matte/70 border border-dashed border-gold/20 text-silver text-xs sm:text-sm';
+          emptyDiv.innerHTML = '<i class="fa-regular fa-clipboard text-gold/60 text-xl block mb-2"></i>Todavía no hay trabajos cargados para este día.';
+          dailyList.appendChild(emptyDiv);
+          return;
+        }
+
+        dayRecords.forEach((item, idx) => {
+          const row = document.createElement('div');
+          row.className = 'bg-matte border border-gold/20 hover:border-gold/40 rounded-xl p-3.5 flex items-center justify-between gap-3 transition-all';
+
+          const leftCol = document.createElement('div');
+          leftCol.className = 'min-w-0 flex-1';
+
+          const topLine = document.createElement('div');
+          topLine.className = 'flex items-center gap-2 mb-0.5';
+
+          const numBadge = document.createElement('span');
+          numBadge.className = 'text-[10px] font-montserrat font-bold px-1.5 py-0.5 rounded bg-charcoal text-gold border border-gold/25';
+          numBadge.textContent = `#${idx + 1}`;
+
+          const timeSpan = document.createElement('span');
+          timeSpan.className = 'text-xs font-montserrat font-semibold text-silver';
+          timeSpan.textContent = `${item.time} hs`;
+
+          const serviceSpan = document.createElement('span');
+          serviceSpan.className = 'text-xs sm:text-sm font-bold text-cream truncate';
+          serviceSpan.textContent = item.service;
+
+          topLine.appendChild(numBadge);
+          topLine.appendChild(timeSpan);
+          topLine.appendChild(serviceSpan);
+          leftCol.appendChild(topLine);
+
+          if (item.note) {
+            const noteLine = document.createElement('p');
+            noteLine.className = 'text-xs text-silver/85 truncate pl-0.5';
+            noteLine.textContent = item.note;
+            leftCol.appendChild(noteLine);
+          }
+
+          const rightCol = document.createElement('div');
+          rightCol.className = 'flex items-center gap-2.5 shrink-0';
+
+          const priceSpan = document.createElement('span');
+          priceSpan.className = 'font-montserrat font-bold text-xs sm:text-sm text-gold-light';
+          priceSpan.textContent = `Gs. ${formatGsNumber(item.amount)}`;
+
+          const delBtn = document.createElement('button');
+          delBtn.type = 'button';
+          const isArmed = regState.pendingDeleteId === item.id;
+          delBtn.className = isArmed
+            ? 'px-2.5 py-1.5 rounded-lg bg-red-600 text-white font-montserrat font-bold text-[11px] transition-all'
+            : 'w-8 h-8 rounded-lg bg-charcoal hover:bg-red-950/70 text-silver hover:text-red-400 border border-gold/15 flex items-center justify-center transition-all';
+          delBtn.innerHTML = isArmed ? '¿Borrar?' : '<i class="fa-regular fa-trash-can text-xs"></i>';
+          delBtn.title = 'Eliminar registro';
+
+          delBtn.addEventListener('click', () => {
+            if (regState.pendingDeleteId === item.id) {
+              clearTimeout(regState.pendingDeleteTimer);
+              regState.pendingDeleteId = null;
+              const updated = loadRecords().filter(r => r.id !== item.id);
+              saveRecords(updated);
+              refreshDashboard();
+            } else {
+              clearTimeout(regState.pendingDeleteTimer);
+              regState.pendingDeleteId = item.id;
+              refreshDashboard();
+              regState.pendingDeleteTimer = setTimeout(() => {
+                regState.pendingDeleteId = null;
+                refreshDashboard();
+              }, 3000);
+            }
+          });
+
+          rightCol.appendChild(priceSpan);
+          rightCol.appendChild(delBtn);
+
+          row.appendChild(leftCol);
+          row.appendChild(rightCol);
+          dailyList.appendChild(row);
+        });
+      }
+
+      function renderDailyComparison(allRecords, selDate, currentTotal) {
+        const prevDate = shiftDateISO(selDate, -1);
+        const prevDayName = getDayNameFromISO(prevDate);
+        const prevRecords = allRecords.filter(r => r.date === prevDate);
+        const prevTotal = prevRecords.reduce((acc, r) => acc + (Number(r.amount) || 0), 0);
+        const prevCount = prevRecords.length;
+
+        compSubtitle.textContent = `Comparado con ${prevDayName} ${formatDisplayDate(prevDate)}`;
+        compPrevSummary.textContent = `Día anterior: Gs. ${formatGsNumber(prevTotal)} (${prevCount === 1 ? '1 trabajo' : `${prevCount} trabajos`})`;
+
+        const diff = currentTotal - prevTotal;
+
+        if (prevTotal === 0 && currentTotal === 0) {
+          compBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-montserrat font-bold text-xs sm:text-sm bg-charcoal text-silver border border-gold/20';
+          compBadge.textContent = 'Gs. 0 (0%)';
+          return;
+        }
+
+        let pctText = '';
+        if (prevTotal === 0 && currentTotal > 0) {
+          pctText = '+100%';
+        } else {
+          const pct = Math.round((diff / prevTotal) * 100);
+          pctText = pct > 0 ? `+${pct}%` : `${pct}%`;
+        }
+
+        if (diff > 0) {
+          compBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-montserrat font-bold text-xs sm:text-sm bg-emerald-950/80 text-emerald-300 border border-emerald-500/40';
+          compBadge.innerHTML = `<i class="fa-solid fa-arrow-trend-up"></i> +Gs. ${formatGsNumber(diff)} (${pctText})`;
+        } else if (diff < 0) {
+          compBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-montserrat font-bold text-xs sm:text-sm bg-red-950/80 text-red-300 border border-red-500/40';
+          compBadge.innerHTML = `<i class="fa-solid fa-arrow-trend-down"></i> -Gs. ${formatGsNumber(Math.abs(diff))} (${pctText})`;
+        } else {
+          compBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-montserrat font-bold text-xs sm:text-sm bg-charcoal text-gold border border-gold/30';
+          compBadge.textContent = 'Gs. 0 (0% · Igual)';
+        }
+      }
+
+      function renderHistoryTable(allRecords, selDate) {
+        historyTbody.innerHTML = '';
+
+        const grouped = new Map();
+        allRecords.forEach(item => {
+          if (!grouped.has(item.date)) {
+            grouped.set(item.date, { date: item.date, count: 0, total: 0 });
+          }
+          const entry = grouped.get(item.date);
+          entry.count += 1;
+          entry.total += Number(item.amount) || 0;
+        });
+
+        const sortedDays = Array.from(grouped.values()).sort((a, b) => b.date.localeCompare(a.date));
+
+        if (sortedDays.length === 0) {
+          const tr = document.createElement('tr');
+          const td = document.createElement('td');
+          td.colSpan = 4;
+          td.className = 'py-6 px-3 text-center text-silver text-xs';
+          td.textContent = 'Aún no hay historial acumulado.';
+          tr.appendChild(td);
+          historyTbody.appendChild(tr);
+          return;
+        }
+
+        const todayISO = getLocalTodayISO();
+
+        sortedDays.forEach(row => {
+          const tr = document.createElement('tr');
+          const isSelected = row.date === selDate;
+          tr.className = isSelected
+            ? 'bg-gold/15 text-cream cursor-pointer transition-colors'
+            : 'hover:bg-charcoalLight/70 text-cream/90 cursor-pointer transition-colors';
+
+          const dayName = getDayNameFromISO(row.date);
+          const dateLabel = row.date === todayISO ? `${formatDisplayDate(row.date)} (Hoy)` : formatDisplayDate(row.date);
+
+          tr.innerHTML = `
+            <td class="py-3 px-3 font-medium whitespace-nowrap">${dateLabel}</td>
+            <td class="py-3 px-3 text-silver">${dayName}</td>
+            <td class="py-3 px-3 text-center font-montserrat font-semibold">${row.count}</td>
+            <td class="py-3 px-3 text-right font-montserrat font-bold text-gold-light whitespace-nowrap">Gs. ${formatGsNumber(row.total)}</td>
+          `;
+
+          tr.addEventListener('click', () => {
+            regState.selectedDate = row.date;
+            hideFeedback();
+            refreshDashboard();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+
+          historyTbody.appendChild(tr);
+        });
+      }
+
+      datePicker.addEventListener('change', (e) => {
+        if (e.target.value) {
+          regState.selectedDate = e.target.value;
+          hideFeedback();
+          refreshDashboard();
+        }
+      });
+
+      prevDayBtn.addEventListener('click', () => {
+        regState.selectedDate = shiftDateISO(regState.selectedDate, -1);
+        hideFeedback();
+        refreshDashboard();
+      });
+
+      nextDayBtn.addEventListener('click', () => {
+        regState.selectedDate = shiftDateISO(regState.selectedDate, 1);
+        hideFeedback();
+        refreshDashboard();
+      });
+
+      todayBtn.addEventListener('click', () => {
+        regState.selectedDate = getLocalTodayISO();
+        hideFeedback();
+        refreshDashboard();
+      });
+
+      whatsappCloseBtn.addEventListener('click', () => {
+        const selDate = regState.selectedDate;
+        const dayRecords = loadRecords()
+          .filter(r => r.date === selDate)
+          .sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0));
+
+        if (dayRecords.length === 0) {
+          showFeedback('No hay trabajos registrados en este día para enviar el cierre.', true);
+          return;
+        }
+
+        const total = dayRecords.reduce((acc, r) => acc + (Number(r.amount) || 0), 0);
+        const dayName = getDayNameFromISO(selDate);
+        const dateFormatted = formatDisplayDate(selDate);
+
+        const byService = new Map();
+        dayRecords.forEach(r => {
+          const prev = byService.get(r.service) || { count: 0, subtotal: 0 };
+          prev.count += 1;
+          prev.subtotal += Number(r.amount) || 0;
+          byService.set(r.service, prev);
+        });
+
+        let msg = `*CIERRE DEL DÍA - BARBERÍA CM* 💈\n`;
+        msg += `📅 *Fecha:* ${dayName} ${dateFormatted}\n`;
+        msg += `✂️ *Trabajos realizados:* ${dayRecords.length}\n\n`;
+        msg += `*Resumen por servicio:*\n`;
+
+        byService.forEach((info, srv) => {
+          msg += `• ${srv} (${info.count}): Gs. ${formatGsNumber(info.subtotal)}\n`;
+        });
+
+        msg += `\n*Detalle de trabajos:*\n`;
+        dayRecords.forEach((r, idx) => {
+          const notePart = r.note ? ` (${r.note})` : '';
+          msg += `${idx + 1}. ${r.time} - ${r.service}${notePart}: Gs. ${formatGsNumber(r.amount)}\n`;
+        });
+
+        msg += `\n💰 *TOTAL RECAUDADO: Gs. ${formatGsNumber(total)}*`;
+
+        const url = `https://wa.me/${OWNER_WHATSAPP}?text=${encodeURIComponent(msg)}`;
+        window.open(url, '_blank', 'noopener,noreferrer');
+      });
+
+      exportCsvBtn.addEventListener('click', () => {
+        const allRecords = loadRecords().sort((a, b) => {
+          if (a.date !== b.date) return a.date.localeCompare(b.date);
+          return (a.createdAt || 0) - (b.createdAt || 0);
+        });
+
+        if (allRecords.length === 0) {
+          showFeedback('Todavía no hay registros guardados para descargar en CSV.', true);
+          return;
+        }
+
+        const escapeCsv = (val) => {
+          const str = String(val ?? '');
+          if (str.includes('"') || str.includes(';') || str.includes(',') || str.includes('\n')) {
+            return `"${str.replace(/"/g, '""')}"`;
+          }
+          return str;
+        };
+
+        const headers = ['Fecha', 'Dia', 'Hora', 'Servicio', 'Detalle_Cliente', 'Monto_Gs'];
+        const rows = allRecords.map(r => [
+          formatDisplayDate(r.date),
+          getDayNameFromISO(r.date),
+          r.time,
+          r.service,
+          r.note || '',
+          Number(r.amount) || 0
+        ].map(escapeCsv).join(';'));
+
+        const csvContent = '\uFEFF' + [headers.join(';'), ...rows].join('\n');
+        const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+        const link = document.createElement('a');
+        const url = URL.createObjectURL(blob);
+
+        link.setAttribute('href', url);
+        link.setAttribute('download', `barberia_christian_martinez_${getLocalTodayISO()}.csv`);
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+
+        showFeedback('Historial descargado en formato CSV.', false);
+      });
+
+      if (openPrivateBtn) {
+        openPrivateBtn.addEventListener('click', () => {
+          openPrivateModule();
+        });
+      }
+
+      exitButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          closePrivateModule();
+        });
+      });
+
+      if (lockBtn) {
+        lockBtn.addEventListener('click', () => {
+          setAuthenticated(false);
+          showPinGate();
+        });
+      }
+
+      window.addEventListener('cm-bookings-updated', () => {
+        if (!privateAdminView.classList.contains('hidden') && !dashboard.classList.contains('hidden')) {
+          renderAdminBookingsSection(regState.selectedDate);
+        }
+      });
+
+      function checkHashRoute() {
+        if (window.location.hash === '#registro') {
+          openPrivateModule();
+        }
+      }
+
+      window.addEventListener('hashchange', checkHashRoute);
+      checkHashRoute();
+    })();
+  </script>
+</body>
+</html>
